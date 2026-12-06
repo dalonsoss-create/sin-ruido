@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-06T11:53:42.602367+00:00",
+  "updated": "2026-12-06T13:01:47.976770+00:00",
   "edition_date_madrid": "2026-12-06",
-  "articles_today_madrid": 464,
+  "articles_today_madrid": 510,
   "app_version": "7e0d3433339332ccbbbab101",
   "app_script_sha256": "65e31cf3da0b08137b88232565104581304dfa94097d820288a65424083e9ede",
-  "collected_before_balance": 1229,
+  "collected_before_balance": 1236,
   "balance_max_per_publisher": 95,
   "publisher_counts": {
-    "20minutos": 92,
+    "20minutos": 95,
     "ABC": 95,
-    "AS": 61,
-    "Cinco Días": 24,
-    "Directo al Paladar": 32,
-    "EL PAÍS": 71,
-    "El Blog Salmón": 16,
-    "El Confidencial": 34,
+    "AS": 68,
+    "Cinco Días": 28,
+    "Directo al Paladar": 33,
+    "EL PAÍS": 66,
+    "El Blog Salmón": 15,
+    "El Confidencial": 35,
     "El Correo de Pozuelo": 14,
     "El Diario de Madrid": 6,
-    "El Español": 58,
-    "El Mundo": 88,
-    "Expansión": 21,
-    "Genbeta": 24,
-    "Hipertextual": 15,
+    "El Español": 55,
+    "El Mundo": 89,
+    "Expansión": 19,
+    "Genbeta": 26,
+    "Hipertextual": 16,
     "La Vanguardia": 95,
-    "MARCA": 30,
+    "MARCA": 25,
     "Motorpasión": 22,
     "The Conversation España": 12,
-    "Xataka": 39,
-    "elDiario.es": 51
+    "Xataka": 37,
+    "elDiario.es": 49
   },
   "public_sitemaps_status": [
     {
@@ -103,7 +103,7 @@
     {
       "id": "elconfidencial-portada",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "id": "elcorreodepozuelo-portada",
@@ -143,7 +143,7 @@
     {
       "id": "elmundo-portada",
       "ok": true,
-      "count": 25
+      "count": 26
     },
     {
       "id": "elmundo-salud",
@@ -218,7 +218,7 @@
     {
       "id": "lavanguardia-portada",
       "ok": true,
-      "count": 105
+      "count": 106
     },
     {
       "id": "madridiario-sucesos",
@@ -253,9 +253,99 @@
   ],
   "articles": [
     {
-      "title": "Osasuna - Elche, en directo: LaLiga EA Sports, en vivo hoy",
-      "link": "https://as.com/futbol/osasuna-elche-en-directo-laliga-ea-sports-en-vivo-hoy-f202612-d/",
-      "date": "2026-12-06T11:51:06+00:00",
+      "title": "El espumoso vasco con 95 puntos Suckling que merece un hueco en nuestra mesa esta Navidad",
+      "link": "https://www.directoalpaladar.com/seleccion/espumoso-vasco-95-puntos-suckling-que-merece-hueco-nuestra-mesa-esta-navidad",
+      "date": "2026-12-06T13:00:34+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Directo al Paladar",
+      "source_id": "directopaladar-general",
+      "category": "Gastronomía",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Científicos franceses lo confirman: el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados",
+      "link": "https://www.genbeta.com/actualidad/cientificos-franceses-confirman-azucar-fundamental-para-consolidar-recuerdos-demuestra-que-hambre-memoria-estan-conectados",
+      "date": "2026-12-06T13:00:33+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Genbeta",
+      "source_id": "genbeta-general",
+      "category": "Tecnología",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Esta incómoda película de terror se volvió de culto y ahora la puedes ver en Movistar+",
+      "link": "https://hipertextual.com/cine-television/esta-incomoda-pelicula-de-terror-se-volvio-de-culto-y-ahora-la-puedes-ver-en-movistar/",
+      "date": "2026-12-06T13:00:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Hipertextual",
+      "source_id": "hipertextual-general",
+      "category": "Cultura",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Max Verstappen se queda sin voz",
+      "link": "https://elpais.com/deportes/formula-1/2026-12-06/max-verstappen-se-queda-sin-voz.html",
+      "date": "2026-12-06T12:59:44+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "EL PAÍS",
+      "source_id": "elpais-deportes",
+      "category": "Motor",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Pedro Sánchez, un presidente silente",
+      "link": "https://www.elmundo.es/espana/2026/12/06/6b155a8afc6c8318048b458d.html",
+      "date": "2026-12-06T12:58:09+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-espana",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Carrera GP Abu Dhabi F1, en directo: última hora de Alonso y Sainz hoy en Yas Marina, en vivo",
+      "link": "https://as.com/motor/formula_1/carrera-gp-abu-dhabi-f1-en-directo-ultima-hora-de-alonso-y-sainz-hoy-en-yas-marina-en-vivo-f202612-d/",
+      "date": "2026-12-06T12:57:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-motor",
+      "category": "Motor",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 1
+    },
+    {
+      "title": "Real Madrid Castilla - Real Jaén en directo: Primera RFEF, hoy, en vivo",
+      "link": "https://as.com/futbol/primera-rfef/real-madrid-castilla-real-jaen-en-directo-primera-rfef-hoy-en-vivo-f202612-d/",
+      "date": "2026-12-06T12:54:58+00:00",
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
       "source": "AS",
@@ -268,9 +358,688 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Real Madrid Castilla - Real Jaén en directo: Primera RFEF, hoy, en vivo",
-      "link": "https://as.com/futbol/primera-rfef/real-madrid-castilla-real-jaen-en-directo-primera-rfef-hoy-en-vivo-f202612-d/",
-      "date": "2026-12-06T11:50:28+00:00",
+      "title": "Pedri sufre una lesión muscular y se une a las bajas de Lamine, De Jong y Cancelo contra el Manchester City",
+      "link": "https://www.elespanol.com/deportes/futbol/20261206/pedri-sufre-lesion-muscular-une-bajas-lamine-jong-cancelo-manchester-city/1003744485715_0.html",
+      "date": "2026-12-06T12:53:23+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Español",
+      "source_id": "elespanol-portada",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Español"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Osasuna - Elche, en directo: LaLiga EA Sports, en vivo hoy",
+      "link": "https://as.com/futbol/osasuna-elche-en-directo-laliga-ea-sports-en-vivo-hoy-f202612-d/",
+      "date": "2026-12-06T12:53:01+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Sánchez, en su primera comparecencia tras su dimisión: \"Ha sido un honor ser el presidente del mejor país del mundo\"",
+      "link": "https://www.elmundo.es/espana/2026/12/06/6b155a20e85ecede378b456f-video.html",
+      "date": "2026-12-06T12:50:41+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-espana",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Recuperan dos cadáveres de los siete inmigrantes que se lanzaron al agua desde una lancha intentando llegar a Gran Canaria",
+      "link": "https://www.elmundo.es/espana/2026/12/06/6b1556c021efa054228b457e.html",
+      "date": "2026-12-06T12:48:46+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Athletic Club - Real Madrid hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
+      "link": "https://as.com/futbol/primera/athletic-club-real-madrid-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+      "date": "2026-12-06T12:45:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Una llamada a tiempo al 112 evita la desgracia antes de quedarse sin batería: rescatan a tres menores en el pico de La Maliciosa",
+      "link": "https://www.20minutos.es/madrid/una-llamada-tiempo-112-evita-desgracia-antes-quedarse-sin-bateria-rescatan-tres-menores-perdidos-pico-maliciosa_7070351_0.html",
+      "date": "2026-12-06T12:42:14+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Iván Ania no esconde su ambición con el Córdoba CF: «Queremos la quinta victoria consecutiva y tiene que ser a través de nuestras señas de identidad»",
+      "link": "https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/ivan-ania-esconde-ambicion-cordoba-queremos-quinta-20261206134106-nts.html",
+      "date": "2026-12-06T12:42:11+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Castilla y León prioriza reducir «de forma decidida» el consumo de antibióticos para frenar las resistencias",
+      "link": "https://www.abc.es/espana/castilla-leon/castilla-leon-prioriza-reducir-forma-decidida-consumo-20261206134050-nt.html",
+      "date": "2026-12-06T12:40:51+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Dónde ver Sevilla - Málaga: canal de TV y streaming online del partido de LaLiga EA Sports 2026-2027",
+      "link": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/ver-sevilla-malaga-canal-streaming-online-partido-20261206133959-nts.html",
+      "date": "2026-12-06T12:40:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La iglesia del Hospital de la Caridad acaricia su reapertura con una eucaristía presidida por el arzobispo de Sevilla",
+      "link": "https://www.abc.es/sevilla/ciudad/iglesia-hospital-caridad-acaricia-reapertura-eucaristia-presidida-20261206213530-nts.html",
+      "date": "2026-12-06T12:39:49+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Salud",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Los vecinos de Toledo reivindican el papel de los barrios en la construcción de la democracia",
+      "link": "https://www.abc.es/espana/castilla-la-mancha/toledo/vecinos-toledo-reivindican-papel-barrios-construccion-democracia-20261206133855-nt.html",
+      "date": "2026-12-06T12:38:55+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Feijóo apuesta por una coalición con Vox \"bien acordada\" que dé \"estabilidad\" y ve \"difícil\" una investidura antes de Reyes",
+      "link": "https://www.20minutos.es/nacional/feijoo-apuesta-por-una-coalicion-con-vox-bien-acordada-que-estabilidad-ve-dificil-una-investidura-antes-reyes_7070353_0.html",
+      "date": "2026-12-06T12:38:19+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "El Med Emre perderá calado tras cortar su palo de popa y se valora \"taladrar\" el casco boca abajo \"para sacar el gasóleo\"",
+      "link": "https://www.elespanol.com/espana/20261206/med-emre-perdera-calado-cortar-palo-popa-valora-taladrar-casco-boca-abajo-sacar-gasoleo/1003744485643_0.html",
+      "date": "2026-12-06T12:37:40+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Español",
+      "source_id": "elespanol-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Español"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Pedri, también baja ante el City",
+      "link": "https://as.com/futbol/primera/pedri-tambien-baja-ante-el-city-f202612-n/",
+      "date": "2026-12-06T12:35:24+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+      "link": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-6/",
+      "date": "2026-12-06T12:34:35+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Celta Fortuna - Mallorca, en directo: LaLiga Hypermotion, hoy en vivo",
+      "link": "https://as.com/futbol/segunda/celta-fortuna-mallorca-en-directo-laliga-hypermotion-hoy-en-vivo-f202612-n/",
+      "date": "2026-12-06T12:33:36+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La Real no encuentra el freno a su peor racha desde 2011",
+      "link": "https://as.com/futbol/primera/la-real-no-encuentra-el-freno-a-su-peor-racha-desde-2011-f202612-n/",
+      "date": "2026-12-06T12:33:26+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Un joven de 22 años mata a su compañero de trabajo de 54 años en Santander y se entrega a la Policía",
+      "link": "https://www.abc.es/espana/cantabria/joven-anos-mata-companero-trabajo-anos-santander-20261206133156-nt.html",
+      "date": "2026-12-06T12:31:56+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Sucesos",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 1
+    },
+    {
+      "title": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\"",
+      "link": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
+      "date": "2026-12-06T12:31:50+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "elDiario.es",
+      "source_id": "eldiario-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Aunque primero estuvo bajo el océano, este volcán emergió hace 100 mil años y hoy es uno de los más activos del mundo",
+      "link": "https://www.eldiario.es/spin/estuvo-oceano-volcan-emergio-100-mil-anos-hoy-activos-mundo-pm_1_13719771.html",
+      "date": "2026-12-06T12:30:59+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "elDiario.es",
+      "source_id": "eldiario-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
+      "link": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
+      "date": "2026-12-06T12:30:23+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Xataka",
+      "source_id": "xataka-general",
+      "category": "Tecnología",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
+      "link": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
+      "date": "2026-12-06T12:30:19+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Juan Roig mantiene el premio del millón de euros para quien bata el récord del mundo de maratón en Valencia",
+      "link": "https://www.abc.es/espana/comunidad-valenciana/juan-roig-mantiene-premio-millon-euros-bata-20261206132942-nt.html",
+      "date": "2026-12-06T12:29:43+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "El Mundial de Fórmula 1 llega a su fin: Fernando Alonso y Carlos Sainz, ante su última carrera en un año desastroso",
+      "link": "https://www.20minutos.es/deportes/deportes_motor/formula-1/gp-abu-dabi-f1-directo-resultados-parrilla-ultima-hora-fernando-alonso-carlos-sainz-yas-marina_7070331_6.html",
+      "date": "2026-12-06T12:23:04+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Motor",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 1
+    },
+    {
+      "title": "El líder de Revuelta, Pablo Gónzalez Gasca, asegura desconocer el motivo de su detención: \"Me han citado a declarar este miércoles en Burgos\"",
+      "link": "https://www.elmundo.es/espana/2026/12/06/6b153559fdddff247c8b458d.html",
+      "date": "2026-12-06T12:21:49+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Sánchez y Feijóo se saludan tras los actos en el Congreso por el Día de la Constitución: \"Nos vemos un día de estos\"",
+      "link": "https://www.elmundo.es/espana/2026/12/06/6b15525ffdddff48568b4581-video.html",
+      "date": "2026-12-06T12:17:37+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-espana",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 2
+    },
+    {
+      "title": "Un aparatoso incendio desata la alarma en un hotel situado en el edificio más alto de Alicante, de 25 plantas: hay 90 desalojados",
+      "link": "https://www.20minutos.es/comunidad-valenciana/alicante/aparatoso-incendio-desata-alarma-hotel-situado-edificiom-mas-alto-alicante-plantas-desalojados_7070346_0.html",
+      "date": "2026-12-06T12:17:13+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Sucesos",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "TikTok borra vídeos que animan a viajar en cayuco a Canarias tras un naufragio con más de 200 migrantes desaparecidos",
+      "link": "https://www.xataka.com/magnet/tiktok-borra-videos-que-animan-a-viajar-cayuco-a-canarias-naufragio-200-migrantes-desaparecidos",
+      "date": "2026-12-06T12:17:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Xataka",
+      "source_id": "xataka-general",
+      "category": "Viajes",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La Comunidad de Madrid activa dos helicópteros sanitarios en Las Rozas y Lozoyuela",
+      "link": "https://www.elmundo.es/madrid/2026/12/06/6b154cc1e4d4d86f548b457e.html",
+      "date": "2026-12-06T12:16:49+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Garcés, en plena crisis: “Estamos donde queríamos estar”",
+      "link": "https://as.com/futbol/primera/garces-en-plena-crisis-estamos-donde-queriamos-estar-f202612-n/",
+      "date": "2026-12-06T12:15:19+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Viral al instante: el momento de Jota Jordi con Sczesny que se repite en redes sin parar",
+      "link": "https://as.com/futbol/videos/viral-al-instante-el-momento-de-jota-jordi-con-sczesny-que-se-repite-en-redes-sin-parar-f202612-v/",
+      "date": "2026-12-06T12:12:31+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La cesta de Navidad se encarece un 8,6%: estos son los alimentos que más suben y los dos únicos que bajan",
+      "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/cesta-navidad-se-encarece-un-8-6-estos-son-los-alimentos-que-mas-suben-los-dos-unicos-que-bajan_7070322_0.html",
+      "date": "2026-12-06T12:11:14+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "El saludo y diálogo entre Feijóo y Sánchez en el acto por la Constitución: \"¿Qué tal, presidente?\", \"Nos vemos uno de estos días\"",
+      "link": "https://www.20minutos.es/nacional/saludo-dialogo-entre-feijoo-sanchez-acto-constitucion-que-tal-presidente-hablamos-uno-estos-dias_7070338_0.html",
+      "date": "2026-12-06T12:02:19+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 1
+    },
+    {
+      "title": "Nobu Barcelona: cocina japonesa con acento peruano en noches con vistas desde la planta 23",
+      "link": "https://www.abc.es/espana/cataluna/nobu-barcelona-cocina-japonesa-acento-peruano-noches-20261206130051-nt.html",
+      "date": "2026-12-06T12:00:51+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Gastronomía",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La otra Navidad dulce de Italia: 9 joyas de la repostería tradicional más allá del Panettone",
+      "link": "https://www.eldiario.es/viajes/navidad-dulce-italia-joyas-reposteria-tradicional-panettone-pm_1_13718776.html",
+      "date": "2026-12-06T12:00:41+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "elDiario.es",
+      "source_id": "eldiario-portada",
+      "category": "Viajes",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Regalos de amigo invisible para los cocinillas de estar por casa que no superan los 20 euros",
+      "link": "https://www.directoalpaladar.com/seleccion/regalos-amigo-invisible-para-cocinillas-estar-casa-que-no-superan-20-euros",
+      "date": "2026-12-06T12:00:25+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Directo al Paladar",
+      "source_id": "directopaladar-general",
+      "category": "Gastronomía",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Solo el 16% de las empresas cree que la Generación Z está preparada para trabajar: la IA complica aún más su entrada al mercado laboral",
+      "link": "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral",
+      "date": "2026-12-06T12:00:25+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Genbeta",
+      "source_id": "genbeta-general",
+      "category": "IA",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "El azafrán es uno de los cultivos más emblemáticos de La Mancha. Ahora afronta su gran crisis existencial",
+      "link": "https://www.xataka.com/magnet/azafran-uno-cultivos-emblematicos-mancha-ahora-afronta-su-gran-crisis-existencial",
+      "date": "2026-12-06T12:00:25+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Xataka",
+      "source_id": "xataka-general",
+      "category": "Tecnología",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Cuándo es el sorteo de la Lotería de Navidad: día y hora",
+      "link": "https://www.abc.es/loteria-de-navidad/sorteo-loteria-navidad-dia-hora-20261206130000-nt.html",
+      "date": "2026-12-06T12:00:05+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Estas han sido las terminaciones del premio Gordo de la Lotería de Navidad en los últimos 10 años",
+      "link": "https://www.abc.es/loteria-de-navidad/terminaciones-premio-gordo-loteria-navidad-ultimos-anos-20261206130000-nt.html",
+      "date": "2026-12-06T12:00:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "El histórico Día de la Constitución en imágenes: los adioses de Sánchez y Armengol, el izado de bandera y el besamanos",
+      "link": "https://www.elmundo.es/album/espana/2026/12/06/6b154e1bfc6c8324288b457c.html",
+      "date": "2026-12-06T11:59:25+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-espana",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Juan Roig, presidente de Mercadona, sobre el premio del millón en el Maratón de Valencia: \"Hasta que no lo batamos, no lo quitamos\"",
+      "link": "https://www.20minutos.es/deportes/juan-roig-presidente-mercadona-sobre-premio-millon-euros-maraton-valencia-hasta-que-no-batamos-no-quitamos_7070335_0.html",
+      "date": "2026-12-06T11:57:36+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Deportes",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Encuentro entre Sánchez y Feijóo en el Día de la Constitución: «Nos vemos uno de estos días»",
+      "link": "https://www.abc.es/espana/encuentro-sanchez-feijoo-dia-constitucion-vemos-dias-20261206124853-nt.html",
+      "date": "2026-12-06T11:48:53+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "ABC",
+      "source_id": "abc-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "ABC"
+      ],
+      "editorial_coincidencias": 2
+    },
+    {
+      "title": "El Depor de Hidalgo siempre vuelve",
+      "link": "https://as.com/futbol/primera/el-depor-de-hidalgo-siempre-vuelve-f202612-n/",
+      "date": "2026-12-06T11:48:45+00:00",
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
       "source": "AS",
@@ -315,6 +1084,21 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Aviso a navegantes: Ultra Naciente no acudirá al derbi canario",
+      "link": "https://as.com/futbol/segunda/aviso-a-navegantes-ultra-naciente-no-acudira-al-derbi-canario-f202612-n/",
+      "date": "2026-12-06T11:47:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Una llamada antes de quedarse sin batería salva a tres menores perdidos en la sierra de Guadarrama",
       "link": "https://www.elmundo.es/madrid/2026/12/06/6b154917e85ece1a058b4579.html",
       "date": "2026-12-06T11:45:40+00:00",
@@ -329,21 +1113,6 @@
       "editorial_portadas": [
         "El Mundo"
       ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Athletic Club - Real Madrid hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
-      "link": "https://as.com/futbol/primera/athletic-club-real-madrid-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
-      "date": "2026-12-06T11:45:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-futbol",
-      "category": "Fútbol",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
       "editorial_coincidencias": 0
     },
     {
@@ -415,6 +1184,70 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Ayuso espera que las negociaciones de gobierno con Vox \"lleguen a buen puerto\" y no se pronuncia para \"no entorpecerlas\"",
+      "link": "https://www.20minutos.es/nacional/ayuso-espera-negociaciones-gobierno-vox-lleguen-buen-puerto-no-pronuncia-no-entorpecerlas_7070334_0.html",
+      "date": "2026-12-06T11:39:55+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Luis García Plaza: “No paran de darnos ojana”",
+      "link": "https://as.com/futbol/primera/luis-garcia-plaza-no-paran-de-darnos-ojana-f202612-n/",
+      "date": "2026-12-06T11:39:07+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Armengol felicita a la \"nueva mayoría parlamentaria\" y aboga por \"cerrar las brechas por las que se escapan la paz y la justicia\"",
+      "link": "https://www.elmundo.es/espana/2026/12/06/6b15283fe4d4d813728b4578.html",
+      "date": "2026-12-06T11:38:37+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Tres detenidos por la muerte de un hombre en una reyerta en València",
+      "link": "https://www.lavanguardia.com/local/valencia/20261206/11702159/tres-detenidos-muerte-hombre-reyerta-valencia.html",
+      "date": "2026-12-06T11:37:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "La Vanguardia"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Muere un hombre tras ser acuchillado en una reyerta en Valencia",
       "link": "https://www.abc.es/espana/comunidad-valenciana/muere-hombre-tras-acuchillado-reyerta-valencia-20261206123656-nt.html",
       "date": "2026-12-06T11:36:56+00:00",
@@ -432,19 +1265,19 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Armengol felicita a la \"nueva mayoría parlamentaria\" y aboga por \"cerrar las brechas por las que se escapan la paz y la justicia\"",
-      "link": "https://www.elmundo.es/espana/2026/12/06/6b15283fe4d4d813728b4578.html",
-      "date": "2026-12-06T11:36:54+00:00",
+      "title": "El nuevo ciclo político empieza con Feijóo a destiempo y Abascal ausente",
+      "link": "https://www.lavanguardia.com/politica/20261206/11702160/celebracion-constitucion-congreso-sanchez-ausencias-feijoo-abascal-cambio-ciclo-politico.html",
+      "date": "2026-12-06T11:36:11+00:00",
       "publication_date_madrid": "2026-12-06",
-      "date_source": "news_sitemap_publication_date",
-      "source": "El Mundo",
-      "source_id": "elmundo-portada",
-      "category": "Sociedad",
+      "date_source": "rss_published",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [
-        "El Mundo"
+        "La Vanguardia"
       ],
       "editorial_coincidencias": 0
     },
@@ -470,17 +1303,17 @@
       "link": "https://www.elmundo.es/cataluna/2026/12/06/6b1541fde85ecebd0d8b4576.html",
       "date": "2026-12-06T11:33:49+00:00",
       "publication_date_madrid": "2026-12-06",
-      "date_source": "news_sitemap_publication_date",
+      "date_source": "rss_published",
       "source": "El Mundo",
       "source_id": "elmundo-portada",
-      "category": "Sociedad",
+      "category": "Internacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [
         "El Mundo"
       ],
-      "editorial_coincidencias": 1
+      "editorial_coincidencias": 0
     },
     {
       "title": "Ahora sí, ahora el Cuti está a punto",
@@ -498,13 +1331,45 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Sánchez defiende con “orgullo” su legado: “Feijóo va a encontrar un país mucho mejor que el de 2018”",
+      "title": "Sánchez promete una “transición ejemplar” y reivindica un legado que deja “un país mucho mejor”",
+      "link": "https://www.lavanguardia.com/politica/20261206/11702161/sanchez-resalta-dejara-feijoo-espana-mejor-recibio-2018.html",
+      "date": "2026-12-06T11:32:27+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "La Vanguardia"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Sánchez saluda a Feijóo en el Congreso: \"Nos vemos uno de estos días\"",
       "link": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html",
       "date": "2026-12-06T11:32:23+00:00",
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
       "source": "elDiario.es",
       "source_id": "eldiario-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 1
+    },
+    {
+      "title": "Juan del Val, sobre quién será el nuevo líder del PSOE: \"Estoy seguro de que no lo conocemos\"",
+      "link": "https://www.20minutos.es/television/juan-val-hormiguero-sobre-quien-sera-nuevo-lider-psoe-estoy-seguro-no-conocemos_7070328_0.html",
+      "date": "2026-12-06T11:30:57+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
       "category": "Política nacional",
       "place": "",
       "classification_version": 6,
@@ -707,7 +1572,24 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Sánchez reaparece el Día de la Constitución para defender su legado y promete una \"transición ejemplar\"",
+      "title": "Precintados siete locales de restauración en Barcelona por plagas o fraudes eléctricos",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261206/11702155/precintados-siete-locales-restauracion-barcelona-plagas-fraudes-electricos.html",
+      "date": "2026-12-06T11:21:56+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "La Vanguardia"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Sánchez reaparece en el Congreso para defender su legado y promete una \"transición ejemplar\"",
       "link": "https://www.20minutos.es/nacional/sanchez-reaparece-dia-constitucion-para-defender-su-legado-promete-una-transicion-ejemplar_7070332_0.html",
       "date": "2026-12-06T11:20:51+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -751,23 +1633,6 @@
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [],
-      "editorial_coincidencias": 1
-    },
-    {
-      "title": "Sánchez celebra la Constitución exhibiendo el país que deja a su sucesor y los líderes del PP se congratulan del \"fin del muro\"",
-      "link": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
-      "date": "2026-12-06T11:16:08+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-portada",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Mundo"
-      ],
       "editorial_coincidencias": 0
     },
     {
@@ -1070,35 +1935,20 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "El líder de Revuelta, Pablo Gónzalez Gasca, en libertad: \"Desconozco las causas que motivaron mi detención\"",
-      "link": "https://www.elmundo.es/espana/2026/12/06/6b153559fdddff247c8b458d.html",
-      "date": "2026-12-06T10:51:27+00:00",
+      "title": "Celtics y Grizzlies completan las semifinales de la Copa NBA",
+      "link": "https://www.lavanguardia.com/deportes/baloncesto/nba/20261206/11702145/celtics-memphis-copa-nba.html",
+      "date": "2026-12-06T10:51:50+00:00",
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-portada",
-      "category": "Sociedad",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Deportes",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [
-        "El Mundo"
+        "La Vanguardia"
       ],
-      "editorial_coincidencias": 1
-    },
-    {
-      "title": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
-      "link": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-6/",
-      "date": "2026-12-06T10:43:58+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-futbol",
-      "category": "Fútbol",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
       "editorial_coincidencias": 0
     },
     {
@@ -1407,6 +2257,40 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Claudio Giráldez, entrenador del Celta de Vigo: \"El Barça ha sido mucho más superior a nosotros que el Real Madrid\"",
+      "link": "https://www.elconfidencial.com/deportes/futbol/liga/2026-12-06/barca-real-madrid-celta-vigo-claudio-giraldez-diferencias_4479567/",
+      "date": "2026-12-06T10:08:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Confidencial",
+      "source_id": "elconfidencial-portada",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Confidencial"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Mata a un compañero de trabajo en Santander y se entrega a la Policía",
+      "link": "https://www.lavanguardia.com/sucesos/20261206/11702131/mata-companero-trabajo-santander-entrega-policia.html",
+      "date": "2026-12-06T10:07:18+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Sucesos",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "La Vanguardia"
+      ],
+      "editorial_coincidencias": 1
+    },
+    {
       "title": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
       "link": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
       "date": "2026-12-06T10:02:23+00:00",
@@ -1499,6 +2383,23 @@
         "ABC"
       ],
       "editorial_coincidencias": 0
+    },
+    {
+      "title": "F1 GP Abu Dabi carrera hoy: resultado de Alonso y Sainz y última hora, Fórmula 1 en directo",
+      "link": "https://www.elconfidencial.com/deportes/2026-12-06/f1-abu-dabi-carrera-directo_4478492/",
+      "date": "2026-12-06T10:00:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Confidencial",
+      "source_id": "elconfidencial-portada",
+      "category": "Motor",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Confidencial"
+      ],
+      "editorial_coincidencias": 2
     },
     {
       "title": "Anna, cocinera, sobre una de las claves para triunfar con los canapés: \"Para dejarlos en la nevera preparados y solo tener que montarlos\"",
@@ -2331,7 +3232,7 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Feijóo llega a tiempo para saludar a Sánchez y ambos se citan para una reunión en una una jornada de cambio de ciclo en el Congreso",
+      "title": "Día de la Constitución, en directo | Feijóo llega a tiempo para saludar a Sánchez y ambos se citan para una reunión en una jornada de cambio de ciclo en el Congreso",
       "link": "https://www.20minutos.es/nacional/dia-constitucion-directo-sanchez-feijoo-coinciden-los-actos-congreso-plena-transicion-politica-tras-29n_7070291_6.html",
       "date": "2026-12-06T08:58:48+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -2523,7 +3424,7 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Día de la Constitución, en directo | Feijóo y Sánchez se saludan al finalizar el acto del Día de la Constitución: \"Nos vemos un día de estos\"",
+      "title": "Día de la Constitución, en directo | Feijóo: \"Me comprometo a garantizar el cumplimiento estricto de la Constitución. Volveremos otra vez a respetar las instituciones\"",
       "link": "https://www.elmundo.es/espana/2026/12/06/6b15193dd458235619c2d611-directo.html",
       "date": "2026-12-06T08:24:20+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -2866,7 +3767,7 @@
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [],
-      "editorial_coincidencias": 1
+      "editorial_coincidencias": 0
     },
     {
       "title": "Horario y dónde ver por televisión el Córdoba CF - Las Palmas",
@@ -3071,7 +3972,7 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Última hora política, en directo | Armengol reivindica la España \"diversa\" y el uso de las lenguas cooficiales como su legado: \"Que no se detenga este camino\"",
+      "title": "Última hora política, en directo | Feijóo, sobre un posible acuerdo con Vox: \"Una coalición bien fundada y acordada da estabilidad\"",
       "link": "https://www.elespanol.com/espana/politica/20261206/ultima-hora-politica-directo-vox-regresa-actos-dia-constitucion-sin-presencia-lider-santiago-abascal/1003744485540_10.html",
       "date": "2026-12-06T07:17:33+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -3447,7 +4348,7 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Abogados del turno de oficio, vocación de ayudar a cambio de una retribución mínima: \"Tenemos fama de no ser buenos y no es cierto\"",
+      "title": "Abogados de oficio, vocación de ayudar por una retribución mínima: \"Tenemos fama de no ser buenos y no es cierto\"",
       "link": "https://www.20minutos.es/nacional/abogados-turno-oficio-vocacion-ayudar-cambio-una-retribucion-minima-tenemos-fama-no-ser-buenos-no-es-cierto_7068733_0.html",
       "date": "2026-12-06T06:59:16+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -3604,10 +4505,10 @@
       "editorial_portadas": [
         "El Mundo"
       ],
-      "editorial_coincidencias": 0
+      "editorial_coincidencias": 1
     },
     {
-      "title": "Israel afirma haber matado al jefe militar de Hamas en Gaza",
+      "title": "Israel mata al quinto jefe militar de Hamas en Gaza desde 2023",
       "link": "https://www.lavanguardia.com/internacional/20261206/11702094/israel-afirma-haber-matado-jefe-militar-hamas-gaza.html",
       "date": "2026-12-06T06:37:19+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -3621,7 +4522,7 @@
       "editorial_portadas": [
         "La Vanguardia"
       ],
-      "editorial_coincidencias": 0
+      "editorial_coincidencias": 1
     },
     {
       "title": "La encrucijada de Page tras la caída de Sánchez: buscar la reelección en Castilla-La Mancha o asaltar Ferraz",
@@ -4316,7 +5217,24 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Las lecciones ya aprendidas de PP y Vox dan pistas sobre el futuro nuevo Gobierno",
+      "title": "Armengol asume el timón del PSOE para una transición de largo recorrido",
+      "link": "https://www.lavanguardia.com/politica/20261206/11701809/armengol-asume-timon-psoe-transicion-recorrido.html",
+      "date": "2026-12-06T05:00:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "La Vanguardia"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Las lecciones ya aprendidas de PP y Vox",
       "link": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
       "date": "2026-12-06T05:00:00+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -4690,23 +5608,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Biombos, disfraces y moduladores de voz: así se preserva la identidad de los mangakas",
-      "link": "https://www.lavanguardia.com/cultura/20261206/11701755/biombos-disfraces-moduladores-voz-asi-preserva-identidad-mangakas-salon-manga-barcelona.html",
-      "date": "2026-12-06T05:00:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Cultura",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "“El olor revive a los muertos”",
       "link": "https://www.lavanguardia.com/lacontra/20261206/11698061/olor-revive-muertos.html",
       "date": "2026-12-06T05:00:00+00:00",
@@ -4911,6 +5812,23 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Biombos, disfraces y moduladores de voz: así se preserva la identidad de los mangakas",
+      "link": "https://www.lavanguardia.com/cultura/20261206/11701755/biombos-disfraces-moduladores-voz-asi-preserva-identidad-mangakas-salon-manga-barcelona.html",
+      "date": "2026-12-06T05:00:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "La Vanguardia",
+      "source_id": "lavanguardia-portada",
+      "category": "Cultura",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "La Vanguardia"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Dos obispos unidos por la misma cruz y trayectoria pastoral",
       "link": "https://www.lavanguardia.com/vida/20261206/11701684/dos-obispos-unidos-cruz-trayectoria-pastoral.html",
       "date": "2026-12-06T05:00:00+00:00",
@@ -4936,23 +5854,6 @@
       "source": "La Vanguardia",
       "source_id": "lavanguardia-portada",
       "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Armengol asume el timón del PSOE para una transición de largo recorrido",
-      "link": "https://www.lavanguardia.com/politica/20261206/11701809/armengol-asume-timon-psoe-transicion-recorrido.html",
-      "date": "2026-12-06T05:00:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -5158,8 +6059,8 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "La inmigración y el ciclo expansivo",
-      "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
+      "title": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
+      "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
       "date": "2026-12-06T04:40:00+00:00",
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
@@ -5173,8 +6074,8 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Ariane Gorin, la CEO de Expedia que quiere salvar las agencias de viaje de la IA",
-      "link": "https://cincodias.elpais.com/opinion/2026-12-06/ariane-gorin-la-ceo-de-expedia-que-quiere-salvar-las-agencias-de-viaje-de-la-ia.html",
+      "title": "La inmigración y el ciclo expansivo",
+      "link": "https://elpais.com/economia/negocios/2026-12-06/la-inmigracion-y-el-ciclo-expansivo.html",
       "date": "2026-12-06T04:40:00+00:00",
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
@@ -5200,89 +6101,6 @@
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Max Verstappen se queda sin voz",
-      "link": "https://elpais.com/deportes/formula-1/2026-12-06/max-verstappen-se-queda-sin-voz.html",
-      "date": "2026-12-06T04:31:25+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-deportes",
-      "category": "Motor",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Premios Sorteo Extraordinario de Lotería Nacional por el Día de la Constitución: comprueba la lista completa",
-      "link": "https://www.abc.es/loterias/loteria-nacional/premios-sorteo-extraordinario-loteria-nacional-dia-constitucion-20261206061500-nt.html",
-      "date": "2026-12-06T04:30:18+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "A qué hora se encienden las luces de Navidad de Madrid y dónde están las calles iluminadas, árboles y belenes",
-      "link": "https://www.abc.es/espana/madrid/hora-encienden-luces-navidad-madrid-hoy-calles-iluminadas-arboles-belenes-20261206053000-nt.html",
-      "date": "2026-12-06T04:30:14+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Ricardo III en la zona dana",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/ricardo-iii-zona-dana-20261206053000-nt.html",
-      "date": "2026-12-06T04:30:09+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Horario de Doña Manolita en Madrid: a qué hora abre, cuándo cierra y mejor hora para comprar un décimo",
-      "link": "https://www.abc.es/loteria-de-navidad/horario-dona-manolita-madrid-hora-abre-cierra-20261206053000-nt.html",
-      "date": "2026-12-06T04:30:03+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
       "editorial_coincidencias": 0
     },
     {
@@ -5646,6 +6464,21 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Pistas para no aburrirse en Navidad en Madrid",
+      "link": "https://elpais.com/economia/negocios/2026-12-06/pistas-para-no-aburrirse-en-navidad-en-madrid.html",
+      "date": "2026-12-06T04:30:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Cinco Días",
+      "source_id": "cincodias-economia",
+      "category": "Empresas",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "CaixaBank afronta sin presiones la cuenta atrás para la venta de la participación pública",
       "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/caixabank-afronta-sin-presiones-la-cuenta-atras-para-la-venta-de-la-participacion-publica.html",
       "date": "2026-12-06T04:30:00+00:00",
@@ -5654,6 +6487,21 @@
       "source": "Cinco Días",
       "source_id": "cincodias-mercados",
       "category": "Economía",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Grecia: transición exprés del carbón al sol",
+      "link": "https://elpais.com/economia/negocios/2026-12-06/grecia-una-transicion-expres-del-carbon-al-sol.html",
+      "date": "2026-12-06T04:30:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Cinco Días",
+      "source_id": "cincodias-economia",
+      "category": "Empresas",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -5676,6 +6524,21 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Gobernar mejor en la era de la IA",
+      "link": "https://elpais.com/economia/negocios/2026-12-06/gobernar-mejor-en-la-era-de-la-ia.html",
+      "date": "2026-12-06T04:30:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Cinco Días",
+      "source_id": "cincodias-economia",
+      "category": "Empresas",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Invertir en banca española ante el nuevo ciclo político: fin del impuesto al sector y más crédito",
       "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-06/invertir-en-banca-espanola-ante-el-nuevo-ciclo-politico-fin-del-impuesto-al-sector-y-mas-credito.html",
       "date": "2026-12-06T04:30:00+00:00",
@@ -5684,6 +6547,21 @@
       "source": "Cinco Días",
       "source_id": "cincodias-mercados",
       "category": "Economía",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La IA se cuela en la botica",
+      "link": "https://elpais.com/economia/negocios/2026-12-06/la-ia-se-cuela-en-la-botica.html",
+      "date": "2026-12-06T04:30:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "Cinco Días",
+      "source_id": "cincodias-economia",
+      "category": "Empresas",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -5751,7 +6629,7 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Una década de la compañía valenciana que curte a jóvenes bailarines en los escenarios",
+      "title": "Una década de la compañía valenciana que curte a los jóvenes bailarines en los escenarios",
       "link": "https://www.lavanguardia.com/local/valencia/20261206/11699216/decada-compania-valenciana-curte-jovenes-bailarines-escenarios.html",
       "date": "2026-12-06T04:30:00+00:00",
       "publication_date_madrid": "2026-12-06",
@@ -5764,23 +6642,6 @@
       "access_status": "unknown",
       "editorial_portadas": [
         "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Horarios especiales de Mercadona hoy, domingo 6 de diciembre, Día de la Constitución",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/horarios-especiales-mercadona-domingo-diciembre-dia-constitucion-20261206051500-nt.html",
-      "date": "2026-12-06T04:15:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
       ],
       "editorial_coincidencias": 0
     },
@@ -5813,91 +6674,6 @@
       "access_status": "unknown",
       "editorial_portadas": [
         "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Maratón Valencia 2026: recorrido y tiempo de paso por cada kilómetro",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/maraton-valencia-2026-recorrido-tiempo-paso-kilometro-20261206050000-nt.html",
-      "date": "2026-12-06T04:00:37+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Maratón Valencia 2026 hoy: cortes de tráfico, líneas de la EMT suprimidas y dónde aparcar",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/maraton-valencia-2026-hoy-cortes-trafico-lineas-20261206050000-nt.html",
-      "date": "2026-12-06T04:00:31+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Si vas a San Sebastián en diciembre y quieres ganar la Lotería de Navidad: la administración que más premios reparte",
-      "link": "https://www.abc.es/loteria-de-navidad/vas-san-sebastian-diciembre-quieres-ganar-loteria-20261206050000-nt.html",
-      "date": "2026-12-06T04:00:13+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Si vas a Badajoz en diciembre y quieres ganar la Lotería de Navidad: esta es la administración que más premios reparte",
-      "link": "https://www.abc.es/loteria-de-navidad/vas-badajoz-diciembre-quieres-ganar-loteria-navidad-20261206050000-nt.html",
-      "date": "2026-12-06T04:00:08+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Qué abre y qué cierra en Valencia hoy, domingo 6 de diciembre, por el Día de la Constitución",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/abre-cierra-valencia-hoy-domingo-diciembre-dia-20261206050000-nt.html",
-      "date": "2026-12-06T04:00:04+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
       ],
       "editorial_coincidencias": 0
     },
@@ -5970,6 +6746,23 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "\"No teníamos plan B\": el PSOE se queda huérfano sin figuras para hacer oposición en el Congreso ni expresidentes para mítines",
+      "link": "https://www.elespanol.com/espana/politica/20261206/no-plan-psoe-queda-huerfano-sin-figuras-hacer-oposicion-congreso-expresidentes-mitines/1003744485180_0.html",
+      "date": "2026-12-06T04:00:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Español",
+      "source_id": "elespanol-portada",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Español"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "La arriesgada maniobra de al Zaidi: la lucha por el petróleo pone a Irak al borde de la guerra civil",
       "link": "https://www.elconfidencial.com/mundo/2026-12-06/la-arriesgada-maniobra-de-al-zaidi-la-lucha-por-el-petroleo_4477879/",
       "date": "2026-12-06T04:00:00+00:00",
@@ -5987,8 +6780,8 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "\"No teníamos plan B\": el PSOE se queda huérfano sin figuras para hacer oposición en el Congreso ni expresidentes para mítines",
-      "link": "https://www.elespanol.com/espana/politica/20261206/no-plan-psoe-queda-huerfano-sin-figuras-hacer-oposicion-congreso-expresidentes-mitines/1003744485180_0.html",
+      "title": "El hundimiento en dos actos: Sánchez difundió que ganaba hasta el final. ¿Engañó a los suyos o le engañaron a él?",
+      "link": "https://www.elespanol.com/espana/20261206/hundimiento-actos-sanchez-difundio-ganaba-final-engano-enganaron/1003744484389_0.html",
       "date": "2026-12-06T04:00:00+00:00",
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
@@ -6017,23 +6810,6 @@
       "access_status": "unknown",
       "editorial_portadas": [
         "El Confidencial"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "El hundimiento en dos actos: Sánchez difundió que ganaba hasta el final. ¿Engañó a los suyos o le engañaron a él?",
-      "link": "https://www.elespanol.com/espana/20261206/hundimiento-actos-sanchez-difundio-ganaba-final-engano-enganaron/1003744484389_0.html",
-      "date": "2026-12-06T04:00:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "El Español",
-      "source_id": "elespanol-portada",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Español"
       ],
       "editorial_coincidencias": 0
     },
@@ -6191,23 +6967,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Las dos décadas de resistencia de Ford Almussafes: así ha sobrevivido a los cierres de Genk, Saarlouis o Colonia",
-      "link": "https://www.elespanol.com/valencia/economia/20261206/decadas-resistencia-ford-almussafes-sobrevivido-cierres-genk-saarlouis-colonia/1003744484366_0.html",
-      "date": "2026-12-06T04:00:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "El Español",
-      "source_id": "elespanol-portada",
-      "category": "Economía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "El Español, líder absoluto en web y redes al superar por tercera vez los 30M de audiencia, según Comscore",
       "link": "https://www.elespanol.com/invertia/medios/20261206/espanol-lider-absoluto-web-redes-superar-tercera-vez-audiencia-comscore/1003744484868_0.html",
       "date": "2026-12-06T04:00:00+00:00",
@@ -6250,6 +7009,23 @@
       "source": "El Español",
       "source_id": "elespanol-portada",
       "category": "Tecnología",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Español"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Las dos décadas de resistencia de Ford Almussafes: así ha sobrevivido a los cierres de Genk, Saarlouis o Colonia",
+      "link": "https://www.elespanol.com/valencia/economia/20261206/decadas-resistencia-ford-almussafes-sobrevivido-cierres-genk-saarlouis-colonia/1003744484366_0.html",
+      "date": "2026-12-06T04:00:00+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "El Español",
+      "source_id": "elespanol-portada",
+      "category": "Economía",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -6676,23 +7452,6 @@
       "access_status": "unknown",
       "editorial_portadas": [
         "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "La civilización no termina nunca",
-      "link": "https://www.abc.es/opinion/jose-f-pelaez-civilizacion-termina-nunca-20261206015421-nt.html",
-      "date": "2026-12-06T00:54:21+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "ABC",
-      "source_id": "abc-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "ABC"
       ],
       "editorial_coincidencias": 0
     },
@@ -7161,6 +7920,51 @@
       "editorial_coincidencias": 1
     },
     {
+      "title": "Los ‘indomables’ del fútbol",
+      "link": "https://as.com/futbol/fotorrelato/los-indomables-del-futbol-f202612-f/",
+      "date": "2026-12-05T23:18:12+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Jugadores que militaron en el Atlético de Madrid y en el Betis",
+      "link": "https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-atletico-de-madrid-y-en-el-betis-f202612-f/",
+      "date": "2026-12-05T23:17:49+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "12 futbolistas que jugaron en el Athletic Club y en el Real Madrid",
+      "link": "https://as.com/futbol/fotorrelato/12-futbolistas-que-jugaron-en-el-athletic-club-y-en-el-real-madrid-f202612-f/",
+      "date": "2026-12-05T23:17:46+00:00",
+      "publication_date_madrid": "2026-12-06",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "El caso Musiala exige al Bayern",
       "link": "https://as.com/futbol/internacional/el-caso-musiala-exige-al-bayern-f202612-n/",
       "date": "2026-12-05T23:13:31+00:00",
@@ -7378,57 +8182,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "El ladrillo toca suelo en rentabilidad",
-      "link": "https://www.lavanguardia.com/dinero/20261206/11701254/ladrillo-toca-suelo-rentabilidad.html",
-      "date": "2026-12-05T23:05:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "La memoria de un hostal medieval de prestigio",
-      "link": "https://www.lavanguardia.com/local/barcelona/20261206/11700845/memoria-hostal-medieval-prestigio.html",
-      "date": "2026-12-05T23:05:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Historia",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Un millón es solo un número",
-      "link": "https://www.lavanguardia.com/dinero/20261206/11701143/millon-numero.html",
-      "date": "2026-12-05T23:05:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Horóscopo del Domingo, 6 de diciembre de 2026 (San Nicolás de Mira, San Emiliano de Híspalis, San Asela de Roma, San Maiorico de África y San Polión de Cibalae)",
       "link": "https://elcorreodepozuelo.com/2026/12/06/horoscopo-del-domingo-6-de-diciembre-de-2026-san-nicolas-de-mira-san-emiliano-de-hispalis-san-asela-de-roma-san-maiorico-de-africa-y-san-polion-de-cibalaearies-salud-en-este-domingo/",
       "date": "2026-12-05T23:04:49+00:00",
@@ -7508,23 +8261,6 @@
       "access_status": "unknown",
       "editorial_portadas": [
         "El Mundo"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Flick: “Desde mi primer día en el Barça vi que Raphinha era un jugador especial”",
-      "link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261206/11701891/flick-mi-primer-dia-barca-vi-raphinha-jugador-especial.html",
-      "date": "2026-12-05T23:02:17+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Deportes",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
       ],
       "editorial_coincidencias": 0
     },
@@ -7661,8 +8397,8 @@
       "publication_date_madrid": "2026-12-06",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -7719,40 +8455,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Remigración, deportación, expulsión",
-      "link": "https://www.lavanguardia.com/internacional/20261206/11701146/remigracion-deportacion-expulsion.html",
-      "date": "2026-12-05T23:00:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Internacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Barcelona: la tentación de una isla en el mar de la derecha",
-      "link": "https://www.lavanguardia.com/cultura/20261206/11701291/barcelona-29-n-vox-pp-cultura-madrid-cocapitalidad.html",
-      "date": "2026-12-05T23:00:00+00:00",
-      "publication_date_madrid": "2026-12-06",
-      "date_source": "rss_published",
-      "source": "La Vanguardia",
-      "source_id": "lavanguardia-portada",
-      "category": "Cultura",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "La Vanguardia"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Tropezón antes del Barça",
       "link": "https://as.com/futbol/internacional/tropezon-antes-del-barca-f202612-n/",
       "date": "2026-12-05T22:57:46+00:00",
@@ -7791,6 +8493,21 @@
       "source": "AS",
       "source_id": "as-motor",
       "category": "Motor",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La victoria del Barcelona ante el Celta en imágenes",
+      "link": "https://as.com/futbol/fotorrelato/la-victoria-del-barcelona-ante-el-celta-en-imagenes-f202612-f/",
+      "date": "2026-12-05T22:40:13+00:00",
+      "publication_date_madrid": "2026-12-05",
+      "date_source": "rss_published",
+      "source": "AS",
+      "source_id": "as-futbol",
+      "category": "Fútbol",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -8114,23 +8831,6 @@
       "access_status": "unknown",
       "editorial_portadas": [
         "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Muere un motorista de 55 años al caer 6 metros sobre la rotonda de Can Misses en Ibiza",
-      "link": "https://www.elmundo.es/baleares/2026/12/05/6b148343e9cf4aa6288b456e.html",
-      "date": "2026-12-05T21:37:39+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Mundo"
       ],
       "editorial_coincidencias": 0
     },
@@ -8660,81 +9360,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Los derechos de las mujeres no pueden negociarse",
-      "link": "https://www.eldiario.es/opinion/derechos-mujeres-no-negociarse_129_13717732.html",
-      "date": "2026-12-05T20:51:45+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "elDiario.es",
-      "source_id": "eldiario-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Los novios de la Muerte",
-      "link": "https://www.eldiario.es/opinion/zona-critica/novios-muerte_129_13718965.html",
-      "date": "2026-12-05T20:51:45+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "elDiario.es",
-      "source_id": "eldiario-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Cuando la \"prioridad nacional\" niega el derecho a existir",
-      "link": "https://www.eldiario.es/opinion/prioridad-nacional-niega-derecho-existir_129_13718847.html",
-      "date": "2026-12-05T20:51:45+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "elDiario.es",
-      "source_id": "eldiario-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "“Tener papeles ya no basta para dejar de tener miedo”: la amenaza de la extrema derecha se cierne sobre los migrantes",
-      "link": "https://www.eldiario.es/desalambre/papeles-no-basta-miedo-amenaza-extrema-derecha-cierne-migrantes_1_13718037.html",
-      "date": "2026-12-05T20:51:44+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "elDiario.es",
-      "source_id": "eldiario-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "La España que viene para los que ya han venido y los que quieren venir",
-      "link": "https://www.eldiario.es/opinion/espana-viene-han-venido-quieren-venir_129_13717683.html",
-      "date": "2026-12-05T20:51:44+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "elDiario.es",
-      "source_id": "eldiario-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Corina Machado, tras los incidentes con chavistas en Venezuela: \"Es un régimen criminal que se extingue\"",
       "link": "https://www.20minutos.es/internacional/maria-corina-machado-tras-incidentes-chavistas-misa-venezuela-regimen-criminal-extingue_7070263_0.html",
       "date": "2026-12-05T20:35:26+00:00",
@@ -8780,21 +9405,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Manso: “¿La Copa contra el Tenerife? Es un sorteo, no se puede hacer gran cosa\"",
-      "link": "https://as.com/futbol/copa_del_rey/manso-la-copa-contra-el-tenerife-es-un-sorteo-no-se-puede-hacer-gran-cosa-f202612-n/",
-      "date": "2026-12-05T20:20:24+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-futbol",
-      "category": "Fútbol",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "OpenAI y Anthropic hallan debilidades en algunos de los sistemas criptográficos que protegen internet",
       "link": "https://www.20minutos.es/tecnologia/actualidad/investigaciones-openai-anthropic-hallan-debilidades-matematicas-algunos-sistemas-criptograficos-protegen-internet_7070261_0.html",
       "date": "2026-12-05T20:20:02+00:00",
@@ -8803,21 +9413,6 @@
       "source": "20minutos",
       "source_id": "20minutos-portada",
       "category": "IA",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "El outfit de Lamine Yamal que no dejó indiferente a nadie del banquillo del Barça",
-      "link": "https://as.com/futbol/videos/el-outfit-de-lamine-yamal-que-no-dejo-indiferente-a-nadie-del-banquillo-del-barca-f202612-v/",
-      "date": "2026-12-05T20:18:45+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-futbol",
-      "category": "Fútbol",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -8885,21 +9480,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Matarazzo: “Esta racha no va a cambiar a menos que nosotros la cambiemos”",
-      "link": "https://as.com/futbol/primera/matarazzo-esta-racha-no-va-a-cambiar-a-menos-que-nosotros-la-cambiemos-f202612-n/",
-      "date": "2026-12-05T19:58:28+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-futbol",
-      "category": "Fútbol",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "La jefa del espionaje británico alerta de que Occidente debe prepararse para 2027: \"El frente de batalla se acerca cada vez más\"",
       "link": "https://www.20minutos.es/internacional/jefa-espionaje-britanico-alerta-occidente-debe-prepararse-2027-frente-batalla-acerca-cada-vez-mas_7070254_0.html",
       "date": "2026-12-05T19:57:47+00:00",
@@ -8955,21 +9535,6 @@
       "source": "20minutos",
       "source_id": "20minutos-portada",
       "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "El Submarino coge velocidad de crucero",
-      "link": "https://as.com/futbol/el-submarino-coge-velocidad-de-crucero-f202612-n/",
-      "date": "2026-12-05T19:33:16+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-futbol",
-      "category": "Fútbol",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -9058,6 +9623,21 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Muere el piloto de una aeronave en un accidente poco después de despegar del aeródromo de Benabarre (Huesca)",
+      "link": "https://www.elmundo.es/espana/2026/12/05/6b1460eae9cf4a971f8b45a1.html",
+      "date": "2026-12-05T19:15:20+00:00",
+      "publication_date_madrid": "2026-12-05",
+      "date_source": "rss_published",
+      "source": "El Mundo",
+      "source_id": "elmundo-espana",
+      "category": "Sucesos",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 1
+    },
+    {
       "title": "Rescatan a 523 migrantes en Canarias en nueve cayucos y buscan a siete desaparecidos que trataron de llegar a nado",
       "link": "https://www.elespanol.com/espana/20261205/rescatan-migrantes-canarias-cayucos-buscan-desaparecidos-trataron-llegar-nado/1003744485444_0.html",
       "date": "2026-12-05T19:13:32+00:00",
@@ -9098,21 +9678,6 @@
       "source": "20minutos",
       "source_id": "20minutos-portada",
       "category": "Internacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Los hinchas del Manchester United intentan boicotear el partido de Premier League",
-      "link": "https://elpais.com/deportes/futbol/2026-12-05/los-hinchas-del-manchester-united-intentan-boicotear-el-partido-de-premier-league.html",
-      "date": "2026-12-05T19:08:31+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-deportes",
-      "category": "Fútbol",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -9380,7 +9945,7 @@
       "editorial_portadas": [
         "El Español"
       ],
-      "editorial_coincidencias": 0
+      "editorial_coincidencias": 1
     },
     {
       "title": "El PSOE arrasa con el voto exterior en feudos históricos del PP",
@@ -9446,7 +10011,7 @@
       "editorial_portadas": [
         "El Mundo"
       ],
-      "editorial_coincidencias": 1
+      "editorial_coincidencias": 0
     },
     {
       "title": "TikTok retira contenidos sobre migración irregular y travesías hacia Canarias tras una petición de Senegal",
@@ -9558,21 +10123,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Albert Rivera revela sus candidatos para sustituir a Pedro Sánchez al frente del PSOE: \"Que no sea alguien que le valga todo\"",
-      "link": "https://www.20minutos.es/nacional/albert-rivera-revela-candidatos-sustituir-pedro-sanchez-frente-psoe-no-alguien-valga-todo_7070232_0.html",
-      "date": "2026-12-05T17:50:10+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "20minutos",
-      "source_id": "20minutos-portada",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "El avance de Vox en España apuntala la normalización de Le Pen y la ultraderecha europea",
       "link": "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
       "date": "2026-12-05T17:48:27+00:00",
@@ -9588,23 +10138,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
-      "link": "https://www.elmundo.es/espana/2026/12/05/6b144b72e4d4d85b168b4585.html",
-      "date": "2026-12-05T17:39:00+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Mundo"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
       "link": "https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles",
       "date": "2026-12-05T17:32:24+00:00",
@@ -9613,51 +10146,6 @@
       "source": "Xataka",
       "source_id": "xataka-general",
       "category": "Ciencia",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Detienen en Barajas a Pablo González Gasca, líder de la organización Revuelta",
-      "link": "https://www.20minutos.es/nacional/detienen-barajas-lider-revuelta-organizacion-juvenil-vinculada-vox_7070225_0.html",
-      "date": "2026-12-05T17:29:55+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "20minutos",
-      "source_id": "20minutos-portada",
-      "category": "Sucesos",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 1
-    },
-    {
-      "title": "Alonso, tras la clasificación en Abu Dabi: \"Con un motor normal, podríamos haber sido primeros en las Q1\"",
-      "link": "https://www.20minutos.es/deportes/deportes_motor/formula-1/fernando-alonso-tras-clasificacion-abu-dabi-con-un-motor-normal-podriamos-haber-sido-primeros-mayoria-las-q1_7070226_0.html",
-      "date": "2026-12-05T17:26:24+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "20minutos",
-      "source_id": "20minutos-portada",
-      "category": "Deportes",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "La Justicia de EEUU rechaza los últimos recursos para evitar la ejecución pública de Nidal Hasan",
-      "link": "https://www.20minutos.es/internacional/justicia-eeuu-rechaza-los-ultimos-recursos-para-evitar-ejecucion-publica-nidal-hasan_7070230_0.html",
-      "date": "2026-12-05T17:21:04+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "20minutos",
-      "source_id": "20minutos-portada",
-      "category": "Internacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -9678,21 +10166,6 @@
       "access_status": "unknown",
       "editorial_portadas": [],
       "editorial_coincidencias": 1
-    },
-    {
-      "title": "El Med Emre será acercado lo máximo al muelle de Cartagena para garantizar la retirada de combustible",
-      "link": "https://www.20minutos.es/nacional/buque-med-emre-sera-acercado-maximo-muelle-cartagena-para-garantizar-seguridad-retirada-combustible_7070229_0.html",
-      "date": "2026-12-05T17:13:51+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "20minutos",
-      "source_id": "20minutos-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
     },
     {
       "title": "Un matrimonio ha trasformado este autobús de 14 metros en un dúplex de lujo con piscina para viajar por Sudamérica",
@@ -9787,36 +10260,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Los socialistas franceses denuncian la agresión a una concejala embarazada de seis meses que impugnó las elecciones cerca de París",
-      "link": "https://www.elmundo.es/internacional/2026/12/05/6b143b9121efa0170f8b457e.html",
-      "date": "2026-12-05T16:46:46+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-internacional",
-      "category": "Internacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Carlo Costanzia se sincera sobre su relación con sus padres: \"Han pasado 35 años y ya es hora de pasar página\"",
-      "link": "https://www.20minutos.es/television/carlo-costanzia-se-sincera-sobre-su-relacion-con-sus-padres-han-pasado-35-anos-creo-que-ya-es-hora-pasar-pagina_7070220_0.html",
-      "date": "2026-12-05T16:45:52+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "20minutos",
-      "source_id": "20minutos-portada",
-      "category": "Sociedad",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "¿Volar volverá a ser solo para ricos? Las aerolíneas suben los precios de los billetes (y no solo por el encarecimiento del combustible)",
       "link": "https://elpais.com/economia/negocios/2026-12-05/volar-volvera-a-ser-solo-para-ricos-las-aerolineas-suben-los-precios-de-los-billetes-y-no-solo-por-el-encarecimiento-del-combustible.html",
       "date": "2026-12-05T16:45:00+00:00",
@@ -9891,21 +10334,6 @@
       "editorial_portadas": [
         "El Español"
       ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Adelante Andalucía pone una pica en Málaga, donde reside el corazón del PP andaluz",
-      "link": "https://www.elmundo.es/andalucia/2026/12/05/6b1435f1fdddff48568b456f.html",
-      "date": "2026-12-05T16:05:31+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "news_sitemap_publication_date",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
       "editorial_coincidencias": 0
     },
     {
@@ -11215,21 +11643,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Wall Street se prepara para trasnochar",
-      "link": "https://elpais.com/economia/2026-12-05/wall-street-se-prepara-para-trasnochar.html",
-      "date": "2026-12-05T04:45:01+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-economia",
-      "category": "Economía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "La banca, urgida a desplegar un escudo cuántico para proteger las contraseñas de sus usuarios",
       "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-05/la-banca-urgida-a-desplegar-un-escudo-cuantico-para-proteger-las-contrasenas-de-sus-usuarios.html",
       "date": "2026-12-05T04:30:01+00:00",
@@ -11313,21 +11726,6 @@
       "source": "EL PAÍS",
       "source_id": "elpais-espana",
       "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "¿Djehuty era él o ella? Dos libros y una exposición resucitan al fiel ministro de la faraona Hatshepsut mientras se plantea el enigma de su identidad",
-      "link": "https://elpais.com/cultura/2026-12-05/djehuty-era-el-o-ella-dos-libros-y-una-exposicion-resucitan-al-fiel-ministro-de-la-faraona-hatshepsut-mientras-se-plantea-el-enigma-de-su-identidad.html",
-      "date": "2026-12-05T04:30:01+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-cultura",
-      "category": "Cultura",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -11501,91 +11899,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Luis Ángel Hierro, crítico del PSOE-A: \"En mayo pedí que se fuera Montero y me quedé solo; ahora ella lo tiene claro\"",
-      "link": "https://www.elespanol.com/espana/andalucia/20261205/luis-angel-hierro-critico-psoe-a-mayo-pedi-montero-quede-solo-ahora-claro/1003744482940_0.html",
-      "date": "2026-12-05T04:00:00+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Español",
-      "source_id": "elespanol-portada",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Crear empleo, no maquillarlo. La oportunidad del nuevo Gobierno",
-      "link": "https://www.elespanol.com/invertia/opinion/20261205/crear-empleo-no-maquillarlo-oportunidad-nuevo-gobierno/1003744483415_13.html",
-      "date": "2026-12-05T04:00:00+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Español",
-      "source_id": "elespanol-portada",
-      "category": "Empresas",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "El cazador cazado: así ha quedado Sánchez atrapado en la telaraña de la cloaca montada para protegerle de la Justicia",
-      "link": "https://www.elespanol.com/reportajes/20261205/cazador-cazado-quedado-sanchez-atrapado-telarana-cloaca-montada-protegerle-justicia/1003744483747_0.html",
-      "date": "2026-12-05T04:00:00+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Español",
-      "source_id": "elespanol-portada",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Navarra cumple con Shakespeare y ya es \"el asombro del mundo\": el PSOE gana donde nació la trama",
-      "link": "https://www.elespanol.com/espana/politica/20261205/navarra-cumple-shakespeare-asombro-mundo-psoe-gana-nacio-trama/1003744484016_0.html",
-      "date": "2026-12-05T04:00:00+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Español",
-      "source_id": "elespanol-portada",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Ayuso sube la apuesta por los autónomos y microempresas: destinará 6,5 millones euros a dar ayudas en 2027",
-      "link": "https://www.elespanol.com/madrid/comunidad/20261205/ayuso-sube-apuesta-autonomos-microempresas-destinara-millones-euros-dar-ayudas/1003744483471_0.html",
-      "date": "2026-12-05T04:00:00+00:00",
-      "publication_date_madrid": "2026-12-05",
-      "date_source": "rss_published",
-      "source": "El Español",
-      "source_id": "elespanol-portada",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Español"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "La sanidad privada concentra el 86% de las consultas ambulatorias de psiquiatría en España",
       "link": "https://www.elmundo.es/salud/2026/12/05/6b12b768e4d4d89c2b8b45ce.html",
       "date": "2026-12-05T00:25:15+00:00",
@@ -11695,21 +12008,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Bruselas acusa a Meta de no proteger a los usuarios de Facebook e Instagram frente a los anuncios fraudulentos",
-      "link": "https://www.xataka.com/legislacion-y-derechos/bruselas-acusa-a-meta-no-proteger-a-usuarios-facebook-e-instagram-frente-a-anuncios-fraudulentos",
-      "date": "2026-12-04T20:37:04+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "Xataka",
-      "source_id": "xataka-general",
-      "category": "Tecnología",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Lo próximo de WhatsApp hará más difícil que extraños te contacten sin tu permiso",
       "link": "https://hipertextual.com/mobile/cambio-claves-nombres-de-usuario-whatsapp/",
       "date": "2026-12-04T20:29:45+00:00",
@@ -11733,36 +12031,6 @@
       "source": "Expansión",
       "source_id": "expansion-mercados",
       "category": "Economía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "La expedición española, encabezada por Sainz, Alonso y Roma, ya tiene dorsales",
-      "link": "https://as.com/motor/mas_motor/la-expedicion-espanola-encabezada-por-sainz-alonso-y-roma-ya-tiene-dorsales-f202612-n/",
-      "date": "2026-12-04T19:22:38+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-motor",
-      "category": "Motor",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "DAZN no emite esta jornada de LaLiga, pero Movistar Plus sí: tienes el partido del FC Barcelona y, de paso, el estreno de 'El Ser Querido'",
-      "link": "https://www.xataka.com/seleccion/dazn-no-emite-esta-jornada-laliga-movistar-plus-tienes-partido-fc-barcelona-paso-estreno-ser-querido",
-      "date": "2026-12-04T19:16:21+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "Xataka",
-      "source_id": "xataka-general",
-      "category": "Fútbol",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -11847,36 +12115,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "La UE se prepara para vetar el gas ruso, pero antes ha disparado sus compras hasta los 10.200 millones",
-      "link": "https://www.xataka.com/energia/ue-se-prepara-para-vetar-gas-ruso-antes-ha-disparado-sus-compras-10-200-millones",
-      "date": "2026-12-04T18:30:26+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "Xataka",
-      "source_id": "xataka-general",
-      "category": "Tecnología",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Bomba de relojería en Ferrari",
-      "link": "https://as.com/motor/formula_1/bomba-de-relojeria-en-ferrari-f202612-n/",
-      "date": "2026-12-04T18:20:57+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "AS",
-      "source_id": "as-motor",
-      "category": "Motor",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Filtrados los precios de los Galaxy S27: esto pagarías por los próximos buques insignia de Samsung",
       "link": "https://hipertextual.com/mobile/samsung-galaxy-s27-precios-europa/",
       "date": "2026-12-04T18:12:00+00:00",
@@ -11937,21 +12175,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Han soltado nueve bisontes europeos en Guadalajara para combatir el cambio climático",
-      "link": "https://www.xataka.com/medicina-y-salud/han-soltado-nueve-bisontes-europeos-guadalajara-para-combatir-cambio-climatico",
-      "date": "2026-12-04T17:50:10+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "Xataka",
-      "source_id": "xataka-general",
-      "category": "Medio ambiente",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "La caída de las tecnológicas estropea la semana de Wall Street",
       "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-04/la-correccion-se-agrava-en-las-bolsas-por-las-dudas-sobre-la-ia.html",
       "date": "2026-12-04T17:44:07+00:00",
@@ -11990,21 +12213,6 @@
       "source": "Motorpasión",
       "source_id": "motorpasion-general",
       "category": "Motor",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
-      "link": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
-      "date": "2026-12-04T17:00:27+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "Xataka",
-      "source_id": "xataka-general",
-      "category": "Tecnología",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -13215,21 +13423,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Mayoral, tras caer en Copa: &quot;No hemos estado a la altura&quot;",
-      "link": "https://www.marca.com/futbol/copa-rey/2026/12/04/mayoral-hemos-altura-video.html",
-      "date": "2026-12-04T08:16:00+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "MARCA",
-      "source_id": "marca-portada",
-      "category": "Fútbol",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Estela Martín, abogada: “Si durante varios años una empresa ha venido entregando cestas de Navidad, se acaba creando un derecho adquirido”",
       "link": "https://www.elblogsalmon.com/protagonistas/estela-martin-abogada-durante-varios-anos-empresa-ha-venido-entregando-cestas-navidad-se-acaba-creando-derecho-adquirido",
       "date": "2026-12-04T08:00:22+00:00",
@@ -13275,21 +13468,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "La despedida de Tévez mantiene en vilo al fútbol: ¿habrá por fin un Messi-Cristiano?",
-      "link": "https://www.marca.com/futbol/2026/12/04/despedida-tevez-mantiene-vilo-futbol-habra-messi-cristiano.html",
-      "date": "2026-12-04T07:54:44+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "MARCA",
-      "source_id": "marca-portada",
-      "category": "Fútbol",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Precios de la gasolina hoy, 4 de diciembre",
       "link": "https://www.motorpasion.com/industria/precios-gasolina-hoy-4-diciembre",
       "date": "2026-12-04T07:37:44+00:00",
@@ -13320,21 +13498,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "El error en el matrimonio que le pueden costar cuatro años de sanción a Jorginho por dopaje",
-      "link": "https://www.marca.com/futbol/album/2026/12/04/error-matrimonio-le-costar-cuatro-anos-sancion-jorginho-dopaje.html",
-      "date": "2026-12-04T07:31:53+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "MARCA",
-      "source_id": "marca-portada",
-      "category": "Fútbol",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Un hombre de 35 años, grave tras sufrir una agresión en una calle de Leganés",
       "link": "https://www.eldiariodemadrid.es/sociedad/sucesos-en-madrid/agresion-leganes-hombre-grave-puerto-canadas-teide/20261204082935148775.html",
       "date": "2026-12-04T07:29:35+00:00",
@@ -13350,21 +13513,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Primera prueba del Dacia Striker, el modelo que rompe con la moda SUV",
-      "link": "https://www.marca.com/coches-y-motos/2026/12/04/primera-prueba-dacia-striker-modelo-rompe-moda-suv.html",
-      "date": "2026-12-04T07:09:22+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "MARCA",
-      "source_id": "marca-portada",
-      "category": "Deportes",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Cierra el Hotel Restaurante El Montico de Tordesillas provocando la cancelación de bodas y comuniones y dejando en suspenso el futuro sus trabajadores",
       "link": "https://www.directoalpaladar.com/viajes/cierra-hotel-restaurante-montico-tordesillas-provocando-cancelacion-bodas-comuniones-dejando-suspenso-futuro-sus-trabajadores",
       "date": "2026-12-04T06:54:21+00:00",
@@ -13373,21 +13521,6 @@
       "source": "Directo al Paladar",
       "source_id": "directopaladar-general",
       "category": "Gastronomía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Pedro Porro: &quot;Es una alegría jugar al lado de Lamine&quot;",
-      "link": "https://www.marca.com/futbol/premier-league/2026/12/04/pedro-porro-aun-me-creo-campeon-mundo.html",
-      "date": "2026-12-04T06:52:38+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "MARCA",
-      "source_id": "marca-portada",
-      "category": "Fútbol",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -13465,36 +13598,6 @@
       "source": "Motorpasión",
       "source_id": "motorpasion-general",
       "category": "Tecnología",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "A menos de una hora de Madrid y todavía es un secreto para muchos: el bonito pueblo de la sierra que cumplió un papel fundamental en la llegada a la luna",
-      "link": "https://www.directoalpaladar.com/viajes/a-hora-madrid-todavia-secreto-para-muchos-bonito-pueblo-sierra-que-cumplio-papel-fundamental-llegada-a-luna",
-      "date": "2026-12-04T05:01:07+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "Directo al Paladar",
-      "source_id": "directopaladar-general",
-      "category": "Gastronomía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Doñana se vuelve más verde y no es una buena noticia: el romero se come al matorral más icónico del parque nacional",
-      "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-04/donana-se-vuelve-mas-verde-y-no-es-una-buena-noticia-el-romero-se-come-al-matorral-mas-iconico-del-parque-nacional.html",
-      "date": "2026-12-04T05:00:00+00:00",
-      "publication_date_madrid": "2026-12-04",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-naturaleza",
-      "category": "Naturaleza",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -14174,23 +14277,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Huang niega haber dado a Trump información sobre la rentabilidad de Nvidia y reconoce el contrabando de sus chips a China",
-      "link": "https://www.elconfidencial.com/tecnologia/2026-12-03/huang-trump-nvidia-china-senado-congreso-chips_4478411/",
-      "date": "2026-12-03T16:37:00+00:00",
-      "publication_date_madrid": "2026-12-03",
-      "date_source": "rss_published",
-      "source": "El Confidencial",
-      "source_id": "elconfidencial-portada",
-      "category": "Tecnología",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Confidencial"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Marions Falomi, española viviendo en EEUU: \"Hay gente que no puede ir a nuestros países a visitar a nuestros familiares por cuestiones de visa\"",
       "link": "https://www.genbeta.com/actualidad/marions-falomi-espanola-viviendo-eeuu-hay-gente-que-no-puede-ir-a-nuestros-paises-a-visitar-a-nuestros-familiares-cuestiones-visa",
       "date": "2026-12-03T16:00:23+00:00",
@@ -14281,21 +14367,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Richard Dawkins abre el libro de los muertos que llevamos dentro: \"Llevamos millones de años arrastrando los errores de la evolución\"",
-      "link": "https://www.elmundo.es/ciencia/2026/12/03/6b09c01121efa0661e8b459d.html",
-      "date": "2026-12-03T14:26:32+00:00",
-      "publication_date_madrid": "2026-12-03",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-ciencia",
-      "category": "Ciencia",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Martín, hijo de Casillas y Sara Carbonero: “Mi padre siempre me dice que tengo que tener humildad, que es lo más importante”",
       "link": "https://www.genbeta.com/espana/martin-hijo-casillas-sara-carbonero-mi-padre-siempre-me-dice-que-tengo-que-tener-humildad-que-importante",
       "date": "2026-12-03T14:00:23+00:00",
@@ -14379,81 +14450,6 @@
       "source": "El Mundo",
       "source_id": "elmundo-salud",
       "category": "Salud",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
-      "link": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
-      "date": "2026-12-03T12:48:26+00:00",
-      "publication_date_madrid": "2026-12-03",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-tecnologia",
-      "category": "Medio ambiente",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Euríbor hoy, 3 de diciembre: vuelve a subir hasta el 3,359% y se acerca al máximo del año",
-      "link": "https://www.expansion.com/mercados/euribor/2026/12/03/euribor-hoy-3-diciembre-vuelve-subir-3-359-acerca-maximo-ano.html",
-      "date": "2026-12-03T12:44:44+00:00",
-      "publication_date_madrid": "2026-12-03",
-      "date_source": "rss_published",
-      "source": "Expansión",
-      "source_id": "expansion-mercados",
-      "category": "Economía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "El Niño actual es el más intenso jamás observado, alerta la ONU",
-      "link": "https://www.elmundo.es/ciencia/2026/12/03/6b1161a0fdddff8e3b8b459c.html",
-      "date": "2026-12-03T12:33:48+00:00",
-      "publication_date_madrid": "2026-12-03",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-ciencia",
-      "category": "Ciencia",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Los bancos acusan en Bolsa los riesgos sobre el cifrado",
-      "link": "https://www.expansion.com/mercados/2026/12/03/bancos-acusan-bolsa-riesgos-sobre-cifrado.html",
-      "date": "2026-12-03T12:31:05+00:00",
-      "publication_date_madrid": "2026-12-03",
-      "date_source": "rss_published",
-      "source": "Expansión",
-      "source_id": "expansion-mercados",
-      "category": "Economía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Andrés Millán, abogado y economista: “Dejar el dinero en el banco es perder poder adquisitivo automáticamente. Como mínimo, déjalo en una cuenta remunerada, pero deberías invertirlo”",
-      "link": "https://www.elblogsalmon.com/protagonistas/andres-millan-abogado-economista-dejar-dinero-banco-perder-poder-adquisitivo-automaticamente-como-minimo-dejalo-cuenta-remunerada-deberias-invertirlo",
-      "date": "2026-12-03T12:00:27+00:00",
-      "publication_date_madrid": "2026-12-03",
-      "date_source": "rss_published",
-      "source": "El Blog Salmón",
-      "source_id": "elblogsalmon-general",
-      "category": "Economía",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
