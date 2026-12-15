@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-15T01:43:16.438986+00:00",
+  "updated": "2026-12-15T03:44:34.473229+00:00",
   "edition_date_madrid": "2026-12-15",
-  "articles_today_madrid": 76,
+  "articles_today_madrid": 77,
   "app_version": "7e0d3433339332ccbbbab101",
   "app_script_sha256": "65e31cf3da0b08137b88232565104581304dfa94097d820288a65424083e9ede",
-  "collected_before_balance": 1164,
+  "collected_before_balance": 1146,
   "balance_max_per_publisher": 95,
   "publisher_counts": {
-    "20minutos": 73,
+    "20minutos": 74,
     "ABC": 95,
     "AS": 73,
     "Cinco Días": 30,
@@ -25,7 +25,7 @@
     "La Vanguardia": 84,
     "Motorpasión": 20,
     "The Conversation España": 15,
-    "Xataka": 74,
+    "Xataka": 73,
     "elDiario.es": 73
   },
   "public_sitemaps_status": [
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "sources_ok": 36,
+  "sources_ok": 38,
   "classification_version": 6,
   "feed_count": 41,
   "sources_status": [
@@ -86,8 +86,8 @@
     },
     {
       "id": "diariodepozuelo-local",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 24
     },
     {
       "id": "directopaladar-general",
@@ -106,8 +106,8 @@
     },
     {
       "id": "elcorreodepozuelo-portada",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 10
     },
     {
       "id": "eldiario-portada",
@@ -252,13 +252,28 @@
   ],
   "articles": [
     {
+      "title": "Delcy Rodríguez concede más de mil indultos y comienzan las liberaciones, entre ellas la del asesor de María Corina Machado",
+      "link": "https://www.20minutos.es/internacional/delcy-rodriguez-anuncia-mas-mil-indultos-comienzan-las-liberaciones-presos-politicos-venezuela_7073465_0.html",
+      "date": "2026-12-15T02:36:56+00:00",
+      "publication_date_madrid": "2026-12-15",
+      "date_source": "rss_published",
+      "source": "20minutos",
+      "source_id": "20minutos-portada",
+      "category": "Internacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Delcy Rodríguez anuncia el \"indulto más grande de la historia\" para 300 presos políticos",
       "link": "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
       "date": "2026-12-15T00:59:48+00:00",
       "publication_date_madrid": "2026-12-15",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-internacional",
       "category": "Internacional",
       "place": "",
       "classification_version": 6,
@@ -469,7 +484,7 @@
       "publication_date_madrid": "2026-12-15",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-internacional",
       "category": "Internacional",
       "place": "",
       "classification_version": 6,
@@ -1553,7 +1568,7 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-espana",
       "category": "Sucesos",
       "place": "",
       "classification_version": 6,
@@ -1677,7 +1692,7 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-espana",
       "category": "Política nacional",
       "place": "",
       "classification_version": 6,
@@ -2161,7 +2176,7 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-espana",
       "category": "Política nacional",
       "place": "",
       "classification_version": 6,
@@ -2178,7 +2193,7 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-espana",
       "category": "Política nacional",
       "place": "",
       "classification_version": 6,
@@ -2195,7 +2210,7 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-espana",
       "category": "Política nacional",
       "place": "",
       "classification_version": 6,
@@ -2242,8 +2257,8 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
-      "category": "Sociedad",
+      "source_id": "elmundo-espana",
+      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -2276,7 +2291,7 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-espana",
       "category": "Política nacional",
       "place": "",
       "classification_version": 6,
@@ -2293,7 +2308,7 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "El Mundo",
-      "source_id": "elmundo-portada",
+      "source_id": "elmundo-internacional",
       "category": "Conflictos",
       "place": "",
       "classification_version": 6,
@@ -2479,6 +2494,40 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "El negocio de encontrar al próximo Messi antes que nadie: \"Vienen con 16 o 17 años y son auténticos animales\"",
+      "link": "https://www.elmundo.es/deportes/futbol/2026/12/14/6b2037dde4d4d8b31c8b4587.html",
+      "date": "2026-12-14T21:21:41+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "rss_published",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Fútbol",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Las 'réplicas' del gran terremoto de Venezuela: muertos aún bajo los escombros, robos, rescatistas voluntarios, créditos de vivienda que no llegan...",
+      "link": "https://www.elmundo.es/cronica/2026/12/14/6b200431e85ececd268b45a2.html",
+      "date": "2026-12-14T21:19:58+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Redsys reconoce un ciberataque a 500.000 tarjetas en el Cyber Monday, pero sin daños",
       "link": "https://www.lavanguardia.com/economia/20261214/11708482/redsys-reconoce-ciberataque-500-000-tarjetas-cyber-monday-danos-clientes.html",
       "date": "2026-12-14T21:19:31+00:00",
@@ -2508,6 +2557,23 @@
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Alfonso Jiménez, de robar el maíz a su padre para alimentar a sus capones a facturar 27 millones con Cascajares: \"Él pensaba que iba a tener un hijo pollero. Mucha gracia no le hacía\"",
+      "link": "https://www.elmundo.es/metropoli/gourmet/2026/12/14/6b182682e85ece277b8b458b.html",
+      "date": "2026-12-14T21:16:43+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "rss_published",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
       "editorial_coincidencias": 0
     },
     {
@@ -2669,6 +2735,23 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Comprobar Primitiva: resultados de hoy, lunes 14 de diciembre de 2026",
+      "link": "https://www.elmundo.es/loterias/2026/12/14/6b2057ac21efa0d06f8b45a1.html",
+      "date": "2026-12-14T20:55:16+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Louzán identifica a Luis Rubiales como el instigador del escándalo Novanet",
       "link": "https://www.abc.es/deportes/futbol/louzan-identifica-luis-rubiales-instigador-escandalo-novanet-20261214215204-nt.html",
       "date": "2026-12-14T20:52:04+00:00",
@@ -2698,6 +2781,23 @@
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Comprobar Bonoloto hoy, lunes 14 de diciembre de 2026",
+      "link": "https://www.elmundo.es/loterias/2026/12/14/6b20567fe4d4d84d518b45bf.html",
+      "date": "2026-12-14T20:50:14+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
       "editorial_coincidencias": 0
     },
     {
@@ -2874,6 +2974,23 @@
       "editorial_coincidencias": 0
     },
     {
+      "title": "Así es Villa Skyfall, la fortaleza de 59,5 millones de dólares inspirada en James Bond que ha comprado el actor Mark Wahlberg",
+      "link": "https://www.elmundo.es/loc/celebrities/2026/12/14/6b1fd1e1fdddff121d8b459c.html",
+      "date": "2026-12-14T20:31:23+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
       "title": "Las tetas, esa eterna fuente de alegrías y penas",
       "link": "https://www.elmundo.es/loc/sin-noticias-de-dior/2026/12/14/6b198658fdddffc9568b45af.html",
       "date": "2026-12-14T20:31:22+00:00",
@@ -2886,6 +3003,40 @@
       "classification_version": 6,
       "access_status": "unknown",
       "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Rosalía según Rosalía: lo que le hace feliz, su desayuno y algunas obsesiones",
+      "link": "https://www.elmundo.es/loc/famosos/2026/12/14/6b1fe42ae85ece18428b45b2.html",
+      "date": "2026-12-14T20:31:22+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Iker Casillas vuelve a ser el 'yerno ideal' esta vez en Venezuela: las imágenes que confirman que su relación con Irene Esser va en serio",
+      "link": "https://www.elmundo.es/loc/famosos/2026/12/14/6b1fdf69e9cf4ac4718b4586.html",
+      "date": "2026-12-14T20:31:22+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "news_sitemap_publication_date",
+      "source": "El Mundo",
+      "source_id": "elmundo-portada",
+      "category": "Sociedad",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [
+        "El Mundo"
+      ],
       "editorial_coincidencias": 0
     },
     {
@@ -4463,8 +4614,8 @@
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "EL PAÍS",
-      "source_id": "elpais-internacional",
-      "category": "Internacional",
+      "source_id": "elpais-espana",
+      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -6072,21 +6223,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal",
-      "link": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
-      "date": "2026-12-14T16:29:51+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Desaparece la mancha provocada en la nivelación de la quilla del Med Emre en el puerto de Cartagena",
       "link": "https://www.20minutos.es/murcia/desaparece-mancha-provocada-durante-nivelacion-quilla-med-emre-puerto-cartagena_7073297_0.html",
       "date": "2026-12-14T16:27:58+00:00",
@@ -6825,21 +6961,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Asiron (EH Bildu), alcalde de Pamplona, coge más de 5.400 euros de de las arcas municipales para pagar las costas tras perder un juicio contra Vox",
-      "link": "https://www.elmundo.es/espana/2026/12/14/6b200917e85ece8e448b458f.html",
-      "date": "2026-12-14T15:19:56+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Muere a los 74 años Javier González Ferrari, exdirector de RTVE e histórico de la radio española",
       "link": "https://www.20minutos.es/comunicacion/muere-los-74-anos-javier-gonzalez-ferrari-exdirector-rtve-historico-radio-espanola_7073246_0.html",
       "date": "2026-12-14T15:17:18+00:00",
@@ -7206,23 +7327,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "La Fiscalía pide a la juez que cite al responsable de las unidades militares en Ceuta cuando se produjo la entrada masiva de inmigrantes",
-      "link": "https://www.elmundo.es/espana/2026/12/14/6b1ff90afc6c83f3458b45b2.html",
-      "date": "2026-12-14T14:55:28+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Sucesos",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Mundo"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Amazon Prime Video pone fecha al regreso de 'Fallout': primer avance de la tercera temporada",
       "link": "https://www.20minutos.es/cinemania/series/fallout-temporada-3-amazon-prime-video-fecha-regreso-avance_7072233_0.html",
       "date": "2026-12-14T14:53:42+00:00",
@@ -7261,21 +7365,6 @@
       "source": "20minutos",
       "source_id": "20minutos-portada",
       "category": "Cultura",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-      "link": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-      "date": "2026-12-14T14:52:01+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -7766,23 +7855,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Murcia repetiría el escenario de 2023, según el 'CIS' autonómico: López Miras no alcanza la absoluta y el PSOE resiste",
-      "link": "https://www.elmundo.es/murcia/2026/12/14/6b1fda8321efa070238b458c.html",
-      "date": "2026-12-14T13:27:00+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [
-        "El Mundo"
-      ],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Detenidos Alfonso Gómez y Jesús Lobera, excargos del gobierno de Aragón, por el caso Forestalia",
       "link": "https://www.lavanguardia.com/natural/20261214/11708174/detenidos-dos-excargos-gobierno-socialista-aragon-trama-renovables.html",
       "date": "2026-12-14T13:21:56+00:00",
@@ -8018,21 +8090,6 @@
         "La Vanguardia"
       ],
       "editorial_coincidencias": 1
-    },
-    {
-      "title": "Primeros pasos para el traspaso: Feijóo le propone a Sánchez crear una Comisión de Trabajo",
-      "link": "https://www.elmundo.es/espana/2026/12/14/6b1fe8a121efa0d06f8b457f-video.html",
-      "date": "2026-12-14T13:01:26+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "news_sitemap_publication_date",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
     },
     {
       "title": "Inaugurado uno de los centros comerciales más grandes del sur de Madrid tras una inversión de 45 millones para cubrir más de 50.000 metros cuadrados",
@@ -8321,21 +8378,6 @@
       "source": "Xataka",
       "source_id": "xataka-general",
       "category": "Tecnología",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "Sánchez atenderá las exigencias de Feijóo \"dentro del marco de la legalidad\" y designa un equipo negociador \"flexible\" comandado por Rubio y Bolaños",
-      "link": "https://www.elmundo.es/espana/2026/12/14/6b1fcf19fc6c833a408b4594.html",
-      "date": "2026-12-14T12:31:01+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-espana",
-      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -11484,21 +11526,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Los alcaldes del PSOE empujan para alejar la sustitución de Sánchez del 23-M",
-      "link": "https://elpais.com/espana/2026-12-14/los-alcaldes-del-psoe-empujan-para-alejar-la-sustitucion-de-sanchez-del-23-m.html",
-      "date": "2026-12-14T04:30:01+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-espana",
-      "category": "Política nacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Serbia afronta una de sus peores tragedias con un Gobierno en funciones y sin credibilidad",
       "link": "https://elpais.com/internacional/2026-12-14/serbia-afronta-una-de-sus-peores-tragedias-con-un-gobierno-en-funciones-y-sin-credibilidad.html",
       "date": "2026-12-14T04:30:01+00:00",
@@ -11507,21 +11534,6 @@
       "source": "EL PAÍS",
       "source_id": "elpais-internacional",
       "category": "Internacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas",
-      "link": "https://elpais.com/espana/2026-12-14/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni-tocarlo-en-navidad-para-evitar-broncas.html",
-      "date": "2026-12-14T04:30:01+00:00",
-      "publication_date_madrid": "2026-12-14",
-      "date_source": "rss_published",
-      "source": "EL PAÍS",
-      "source_id": "elpais-espana",
-      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -11544,8 +11556,8 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "La amnistía encalla con nueve activistas tras finiquitar el perdón a la dirección política del ‘procés’",
-      "link": "https://elpais.com/espana/catalunya/2026-12-14/la-amnistia-encalla-con-nueve-activistas-tras-finiquitar-el-perdon-a-la-direccion-politica-del-proces.html",
+      "title": "Los alcaldes del PSOE empujan para alejar la sustitución de Sánchez del 23-M",
+      "link": "https://elpais.com/espana/2026-12-14/los-alcaldes-del-psoe-empujan-para-alejar-la-sustitucion-de-sanchez-del-23-m.html",
       "date": "2026-12-14T04:30:01+00:00",
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
@@ -11559,8 +11571,23 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Un 25% de los ‘centennials’ afirman que agredir a un político puede estar justificado",
-      "link": "https://elpais.com/espana/2026-12-14/un-25-de-los-centennials-afirman-que-agredir-a-un-politico-puede-estar-justificado.html",
+      "title": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas",
+      "link": "https://elpais.com/espana/2026-12-14/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni-tocarlo-en-navidad-para-evitar-broncas.html",
+      "date": "2026-12-14T04:30:01+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "rss_published",
+      "source": "EL PAÍS",
+      "source_id": "elpais-espana",
+      "category": "Política nacional",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "La amnistía encalla con nueve activistas tras finiquitar el perdón a la dirección política del ‘procés’",
+      "link": "https://elpais.com/espana/catalunya/2026-12-14/la-amnistia-encalla-con-nueve-activistas-tras-finiquitar-el-perdon-a-la-direccion-politica-del-proces.html",
       "date": "2026-12-14T04:30:01+00:00",
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
@@ -11589,14 +11616,14 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Gullit lee el periódico",
-      "link": "https://elpais.com/deportes/futbol/2026-12-14/gullit-lee-el-periodico.html",
+      "title": "Un 25% de los ‘centennials’ afirman que agredir a un político puede estar justificado",
+      "link": "https://elpais.com/espana/2026-12-14/un-25-de-los-centennials-afirman-que-agredir-a-un-politico-puede-estar-justificado.html",
       "date": "2026-12-14T04:30:01+00:00",
       "publication_date_madrid": "2026-12-14",
       "date_source": "rss_published",
       "source": "EL PAÍS",
-      "source_id": "elpais-deportes",
-      "category": "Fútbol",
+      "source_id": "elpais-espana",
+      "category": "Política nacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -11612,6 +11639,21 @@
       "source": "EL PAÍS",
       "source_id": "elpais-cultura",
       "category": "Cultura",
+      "place": "",
+      "classification_version": 6,
+      "access_status": "unknown",
+      "editorial_portadas": [],
+      "editorial_coincidencias": 0
+    },
+    {
+      "title": "Gullit lee el periódico",
+      "link": "https://elpais.com/deportes/futbol/2026-12-14/gullit-lee-el-periodico.html",
+      "date": "2026-12-14T04:30:01+00:00",
+      "publication_date_madrid": "2026-12-14",
+      "date_source": "rss_published",
+      "source": "EL PAÍS",
+      "source_id": "elpais-deportes",
+      "category": "Fútbol",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -12653,21 +12695,6 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "El ex príncipe Andrés, investigado por posible abuso de cargo público en sus tratos con la Libia de Gadafi",
-      "link": "https://www.elmundo.es/internacional/2026/12/13/6b1efb37fc6c83921f8b457a.html",
-      "date": "2026-12-13T20:13:43+00:00",
-      "publication_date_madrid": "2026-12-13",
-      "date_source": "rss_published",
-      "source": "El Mundo",
-      "source_id": "elmundo-internacional",
-      "category": "Internacional",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
       "title": "Cuba, entre el escepticismo y la urgencia ante el plan de Estados Unidos: “Si esa es la vía, adelante”",
       "link": "https://elpais.com/us/2026-12-12/cuba-entre-el-escepticismo-y-la-urgencia-ante-el-plan-de-estados-unidos-si-esa-es-la-via-adelante.html",
       "date": "2026-12-13T20:13:07+00:00",
@@ -12948,21 +12975,6 @@
       "source": "Directo al Paladar",
       "source_id": "directopaladar-general",
       "category": "Gastronomía",
-      "place": "",
-      "classification_version": 6,
-      "access_status": "unknown",
-      "editorial_portadas": [],
-      "editorial_coincidencias": 0
-    },
-    {
-      "title": "La fisioterapeuta Stephi Burnell lo tiene claro: \"Mover los ojos es uno de los mejores alimentos para el cerebro\"",
-      "link": "https://www.xataka.com/medicina-y-salud/fisioterapeuta-stephi-burnell-tiene-claro-mover-ojos-uno-mejores-alimentos-para-cerebro",
-      "date": "2026-12-13T18:01:21+00:00",
-      "publication_date_madrid": "2026-12-13",
-      "date_source": "rss_published",
-      "source": "Xataka",
-      "source_id": "xataka-general",
-      "category": "Tecnología",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -13690,14 +13702,14 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Francina Armengol: “El PSOE tiene que estar en los valores y la defensa de las políticas que hemos hecho”",
-      "link": "https://elpais.com/espana/elecciones-generales/2026-12-13/francina-armengol-el-psoe-tiene-que-estar-en-los-valores-y-la-defensa-de-las-politicas-que-hemos-hecho.html",
+      "title": "La esperanza se abre paso en Israel",
+      "link": "https://elpais.com/internacional/2026-12-13/la-esperanza-se-abre-paso-en-israel.html",
       "date": "2026-12-13T04:30:01+00:00",
       "publication_date_madrid": "2026-12-13",
       "date_source": "rss_published",
       "source": "EL PAÍS",
-      "source_id": "elpais-espana",
-      "category": "Política nacional",
+      "source_id": "elpais-internacional",
+      "category": "Internacional",
       "place": "",
       "classification_version": 6,
       "access_status": "unknown",
@@ -13705,8 +13717,8 @@
       "editorial_coincidencias": 0
     },
     {
-      "title": "Inmigrantes entre la confianza y el miedo: “No podrán hacer lo que quieran, las calles son del pueblo todavía”",
-      "link": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html",
+      "title": "Francina Armengol: “El PSOE tiene que estar en los valores y la defensa de las políticas que hemos hecho”",
+      "link": "https://elpais.com/espana/elecciones-generales/2026-12-13/francina-armengol-el-psoe-tiene-que-estar-en-los-valores-y-la-defensa-de-las-politicas-que-hemos-hecho.html",
       "date": "2026-12-13T04:30:01+00:00",
       "publication_date_madrid": "2026-12-13",
       "date_source": "rss_published",
