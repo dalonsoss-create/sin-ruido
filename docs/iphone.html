@@ -295,6 +295,7 @@
 <script src="./intereses.js?v=2"></script>
 <script src="./fotos.js?v=2"></script>
 <script src="./acceso.js?v=2"></script>
+<script src="./duplicados.js?v=1"></script>
 <script>
 (function(){
 "use strict";
@@ -469,6 +470,7 @@ function matchesReader(a){
 }
 function filtered(){
   let list=articles.filter(a=>isToday(a)&&matchesReader(a));
+  if(window.SinRuidoDuplicados)list=window.SinRuidoDuplicados.dedupe(list);
   if(el("sort").value==="recientes")list.sort((a,b)=>new Date(b.date)-new Date(a.date));else list.sort((a,b)=>weight(b)-weight(a));
   return list;
 }
@@ -476,11 +478,12 @@ function essentialsFromYesterday(){
   // Excepción editorial explícita: hasta 48 h y solamente lo recogido
   // en al menos una de las cinco fuentes RSS de portada.
   const now=Date.now();
-  const previous=articles.filter(a=>{
+  let previous=articles.filter(a=>{
     const age=(now-Date.parse(a.date))/3600000;
     return Number.isFinite(age)&&age>=0&&age<=48&&!isToday(a)&&
       portadasDe(a).length>0&&matchesReader(a);
   }).sort((a,b)=>weight(b)-weight(a));
+  if(window.SinRuidoDuplicados)previous=window.SinRuidoDuplicados.dedupe(previous).sort((a,b)=>weight(b)-weight(a));
   const out=[],categories=new Set(),publishers=new Set();
   for(const a of previous){
     if(out.length>=6)break;

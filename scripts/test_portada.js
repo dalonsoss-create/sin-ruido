@@ -10,6 +10,7 @@ const ctx={window:{},Date,Intl,Set,Map,Math,Number,String,Array,JSON};
 vm.createContext(ctx);
 vm.runInContext(political,ctx);
 vm.runInContext(interests,ctx);
+vm.runInContext(fs.readFileSync("docs/duplicados.js","utf8"),ctx);
 function extract(start,end){
   const a=html.indexOf(start),b=html.indexOf(end,a+start.length);
   assert(a>=0&&b>a,"No se encuentra función de filtro: "+start);
@@ -119,3 +120,29 @@ assert(html.includes('if(!document.hidden){refreshPublishedEdition();checkLiveAp
 assert(html.includes('if(event.persisted){refreshPublishedEdition();checkLiveAppVersion()}'),"Volver desde caché bfcache debe revisar la aplicación");
 assert(html.includes('appIsBeingEdited()'),"No interrumpir personalización durante actualización");
 console.log("OK: filtros de usuario, fuentes, vetos, noticias de hoy y orden cronológico verificados.");
+
+const d=(title,source,access_status="unknown",category="Sociedad")=>({title,source,access_status,category,date:NOW,link:"https://example.com/"+encodeURIComponent(source+title)});
+const copies=[
+ d("La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presunto fraude de ayudas de la UE","El Mundo","subscription"),
+ d("La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presuntos contratos irregulares","20minutos"),
+ d("La Fiscalía Europea entra en la sede de Vox tras pedir investigar a Buxadé","ABC"),
+ d("La Fiscalía Europea entra en la sede de Vox por el caso de los asistentes de Buxadé","elDiario.es","free"),
+ d("La Fiscalía Europea investiga una trama de fraude fiscal en Portugal","Otro medio")
+];
+const dedupe=ctx.window.SinRuidoDuplicados.dedupe;
+let chosen=dedupe(copies);
+assert.equal(chosen.length,2,"Agrupar redacciones del mismo suceso, no otros fraudes");
+assert(chosen.includes(copies[3]),"Prioridad de acceso libre explícito");
+assert.equal(dedupe(copies.filter(x=>x!==copies[3]))[0].source,"20minutos","Priorizar acceso probablemente abierto frente a suscripción");
+assert.equal(dedupe(copies.slice(0,4),[copies[3]]).length,0,"Una noticia revisada no reaparece con otro periódico");
+const military=[
+ d("Muere un militar de 21 años en unas maniobras en Valladolid","elDiario.es","unknown","Sucesos"),
+ d("Muere un soldado de 21 años en unas maniobras del Ejército en Valladolid","20minutos","unknown","Conflictos"),
+ d("Muere un soldado de 21 años al volcar su vehículo en el campo de maniobras y tiro de Valladolid","La Vanguardia","unknown","Política nacional"),
+ d("Muere un militar del Ejército de Tierra en unas maniobras en Renedo (Valladolid)","El Español","unknown","Conflictos"),
+ d("Muere un joven militar tras volcar un vehículo en el campo de maniobras y tiro de Renedo-Cabezón, en Valladolid","ABC")
+];
+assert.equal(dedupe(military).length,1,"Agrupar un hecho incluso con categorías diferentes");
+assert.equal(dedupe([military[0],d("Muere un militar de 45 años en unas maniobras en Valladolid","Otro medio")]).length,2,"No mezclar cifras incompatibles");
+assert.equal(dedupe([military[0],{...military[1],date:"2026-11-22T11:00:00Z"}]).length,2,"No agrupar sucesos distantes en el tiempo");
+console.log("OK: agrupación, acceso, noticias vistas y límites temporales.");

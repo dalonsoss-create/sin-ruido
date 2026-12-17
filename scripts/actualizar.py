@@ -274,9 +274,11 @@ def main():
         if when.tzinfo is None:when=when.replace(tzinfo=dt.timezone.utc)
         if now-when>dt.timedelta(hours=72) or when-now>dt.timedelta(hours=4):continue
         if a.get("source_id") and a["source_id"] not in active_ids:continue
-        titlekey=re.sub(r"\W+","",a.get("title","").casefold())
+        # Conservar versiones de distintas cabeceras para elegir en el navegador.
+        normalized_title=re.sub(r"\W+","",a.get("title","").casefold())
+        titlekey=(a.get("source",""),normalized_title)
         urlkey=a.get("link","").split("?")[0]
-        if not titlekey or not urlkey:continue
+        if not normalized_title or not urlkey:continue
         if titlekey in seen or urlkey in seen:
             original=seen.get(titlekey) or seen.get(urlkey)
             if original:

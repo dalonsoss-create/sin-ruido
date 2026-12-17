@@ -498,6 +498,7 @@ body.settings-open{overflow:hidden}
 <script src="./intereses.js?v=2"></script>
 <script src="./politica.js?v=1"></script>
 <script src="./acceso.js?v=2"></script>
+<script src="./duplicados.js?v=1"></script>
 <script src="./fuentes-personales.js?v=1"></script>
 <script src="./copia.js?v=1"></script>
 <script>
@@ -768,18 +769,24 @@ function matchesReader(a){
 // hacer pasar noticias de ayer por noticias publicadas hoy.
 // Todos los componentes de portada usan exactamente los mismos filtros.
 // Las noticias de ayer nunca rellenan una edición sin novedades.
+function uniqueStories(list){
+  const valid=list.filter(a=>!isReviewed(a));
+  if(window.SinRuidoDuplicados){
+    const reviewed=typeof reviewedStories==="undefined"?[]:reviewedStories.values();
+    return window.SinRuidoDuplicados.dedupe(list,reviewed);
+  }
+  return valid.sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+}
 function eligibleToday(){
-  return articles.filter(a=>isToday(a)&&!isReviewed(a)&&matchesReader(a))
-    .filter(a=>Number.isFinite(Date.parse(a.date)))
-    .sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+  return uniqueStories(articles.filter(a=>isToday(a)&&matchesReader(a))
+    .filter(a=>Number.isFinite(Date.parse(a.date))));
 }
 // La portada general permanece limitada a HOY. Al entrar en un tema,
  // consultar TODO el archivo disponible y paginarlo de 20 en 20.
 function eligibleForView(){
   if(activeTopic==="Todas")return eligibleToday();
-  return articles.filter(a=>!isReviewed(a)&&matchesReader(a))
-    .filter(a=>Number.isFinite(Date.parse(a.date)))
-    .sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+  return uniqueStories(articles.filter(a=>matchesReader(a))
+    .filter(a=>Number.isFinite(Date.parse(a.date))));
 }
 function filtered(){return eligibleForView()}
 function titleAnchor(a){
@@ -1060,7 +1067,7 @@ function render(){
   el("visible-count").textContent=activeTopic==="Todas"
     ?"Mostrando "+visible+" de "+list.length+" titulares de hoy"
     :"Mostrando "+visible+" de "+list.length+" de tu selección · "+totalInTopic+
-      " en el archivo"+(excludedInTopic?" · "+excludedInTopic+" fuera por tus filtros, fuentes o ya vistas":"");
+      " en el archivo"+(excludedInTopic?" · "+excludedInTopic+" fuera por filtros, fuentes, duplicados o ya vistas":"");
   const more=el("more-wrap");
   more.hidden=visible>=list.length;
   el("more-counter").textContent="Has visto "+visible+" de "+list.length+" noticias.";

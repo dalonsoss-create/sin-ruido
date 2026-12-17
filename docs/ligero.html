@@ -15,7 +15,7 @@ small{display:block;color:#666;font-size:12px;margin-top:6px}a.back{display:inli
 <button id="refresh" type="button">↻ Comprobar titulares</button>
 <a class="back" href="./">Abrir versión completa →</a>
 <div id="news"></div>
-</main><script>
+</main><script src="./acceso.js?v=2"></script><script src="./duplicados.js?v=1"></script><script>
 (function(){
 var status=document.getElementById("status"),list=document.getElementById("news"),button=document.getElementById("refresh");
 function dateKey(x){var d=new Date(x);if(isNaN(d.getTime()))return "";
@@ -25,7 +25,7 @@ var obj={};for(var i=0;i<p.length;i++)obj[p[i].type]=p[i].value;return obj.year+
 function load(){
 button.disabled=true;status.textContent="Consultando la edición…";
 fetch("./noticias.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw Error("Error HTTP "+r.status);return r.json()}).then(function(data){
-var today=dateKey(new Date());var all=(data.articles||[]).filter(function(a){return dateKey(a.date)===today});var seen={};var filtered=[];
+var today=dateKey(new Date());var all=(data.articles||[]).filter(function(a){return dateKey(a.date)===today});if(window.SinRuidoDuplicados)all=window.SinRuidoDuplicados.dedupe(all);var seen={};var filtered=[];
 all.forEach(function(a){if(filtered.length>=20)return;if(!a.title||!a.link||!/^https:\/\//.test(a.link)||seen[a.source])return;seen[a.source]=true;filtered.push(a)});
 list.textContent="";
 filtered.forEach(function(a){var art=document.createElement("article");var link=document.createElement("a");link.href=a.link;link.textContent=a.title;link.target="_blank";link.rel="noopener noreferrer";
